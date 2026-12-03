@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-03T06:20:10Z",
- "fetchedAt": "2026-12-03T06:20:10Z",
+ "snapshot": "2026-12-03T06:00:00Z",
+ "fetchedAt": "2026-12-03T09:20:10Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -15,10 +15,49 @@
    "errors": []
   },
   "tcvitals": {
-   "ok": false,
-   "error": "no tcvitals cycle available: HTTP 403 for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/06/atmos/gfs.t06z.syndata.tcvitals.tm00; https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/00/atmos/gfs.t00z.syndata.tcvitals.tm00: not a tcvitals file (cycle not publish"
+   "ok": true,
+   "cycle": "2026-12-03T06:00:00Z",
+   "storms": 1,
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
- "storms": []
+ "storms": [
+  {
+   "id": "sh052026",
+   "name": "Five",
+   "rawName": "FIVE",
+   "kind": "cyclone",
+   "basin": "Australian region",
+   "status": "active",
+   "stale": false,
+   "updated": "2026-12-03T06:00:00Z",
+   "track": [
+    {
+     "t": "2026-12-03T06:00:00Z",
+     "lat": -5.7,
+     "lon": 90.9,
+     "kt": 35,
+     "hpa": 1005
+    }
+   ],
+   "forecast": [],
+   "forecastIssued": null,
+   "forecastBase": null,
+   "source": "NOAA tcvitals",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/06/atmos/gfs.t06z.syndata.tcvitals.tm00",
+   "authority": "JTWC",
+   "official": [
+    "Bureau of Meteorology (Australia)",
+    "https://www.bom.gov.au/cyclone/"
+   ],
+   "windAvg": "1-minute",
+   "people": null,
+   "codes": {
+    "atcf": "sh052026",
+    "gdacs": null,
+    "code": "05S"
+   }
+  }
+ ]
 }
