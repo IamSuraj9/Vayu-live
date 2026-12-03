@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-03T12:00:00Z",
- "fetchedAt": "2026-12-03T15:20:22Z",
+ "fetchedAt": "2026-12-03T18:20:10Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,10 +9,12 @@
    "errors": []
   },
   "gdacs": {
-   "ok": true,
+   "ok": false,
    "events": 1,
-   "used": 1,
-   "errors": []
+   "used": 0,
+   "errors": [
+    "SIX-26: https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001354&episodeid=1: The read operation timed out"
+   ]
   },
   "tcvitals": {
    "ok": true,
@@ -84,48 +86,11 @@
      "hpa": 1003
     }
    ],
-   "forecast": [
-    {
-     "h": 12,
-     "lat": -10.9,
-     "lon": 173.6,
-     "kt": 40
-    },
-    {
-     "h": 24,
-     "lat": -11.2,
-     "lon": 171.8,
-     "kt": 40
-    },
-    {
-     "h": 36,
-     "lat": -11.4,
-     "lon": 169.9,
-     "kt": 35
-    },
-    {
-     "h": 48,
-     "lat": -11.8,
-     "lon": 168.4,
-     "kt": 35
-    },
-    {
-     "h": 60,
-     "lat": -12.1,
-     "lon": 167.3,
-     "kt": 30
-    },
-    {
-     "h": 72,
-     "lat": -12.4,
-     "lon": 166.4,
-     "kt": 25
-    }
-   ],
-   "forecastIssued": "2026-12-03T12:00:00Z",
-   "forecastBase": "2026-12-03T12:00:00Z",
-   "source": "JTWC via GDACS + NOAA tcvitals",
-   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001354",
+   "forecast": [],
+   "forecastIssued": null,
+   "forecastBase": null,
+   "source": "NOAA tcvitals",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/12/atmos/gfs.t12z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "Fiji Meteorological Service",
@@ -139,7 +104,7 @@
    },
    "codes": {
     "atcf": "sh062026",
-    "gdacs": 1001354,
+    "gdacs": null,
     "code": "06P"
    }
   }
