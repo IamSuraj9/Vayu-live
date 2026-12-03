@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-03T12:00:00Z",
- "fetchedAt": "2026-12-03T18:20:10Z",
+ "snapshot": "2026-12-03T18:00:00Z",
+ "fetchedAt": "2026-12-03T21:20:10Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,31 +9,29 @@
    "errors": []
   },
   "gdacs": {
-   "ok": false,
+   "ok": true,
    "events": 1,
-   "used": 0,
-   "errors": [
-    "SIX-26: https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001354&episodeid=1: The read operation timed out"
-   ]
+   "used": 1,
+   "errors": []
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-03T12:00:00Z",
+   "cycle": "2026-12-03T18:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/12/atmos/gfs.t12z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
  "storms": [
   {
    "id": "sh052026",
-   "name": "Five",
-   "rawName": "FIVE",
+   "name": "Bertrand",
+   "rawName": "BERTRAND",
    "kind": "cyclone",
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-03T12:00:00Z",
+   "updated": "2026-12-03T18:00:00Z",
    "track": [
     {
      "t": "2026-12-03T06:00:00Z",
@@ -48,13 +46,20 @@
      "lon": 89.8,
      "kt": 40,
      "hpa": 1002
+    },
+    {
+     "t": "2026-12-03T18:00:00Z",
+     "lat": -5.8,
+     "lon": 89.2,
+     "kt": 50,
+     "hpa": 997
     }
    ],
    "forecast": [],
    "forecastIssued": null,
    "forecastBase": null,
    "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/12/atmos/gfs.t12z.syndata.tcvitals.tm00",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/18/atmos/gfs.t18z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "Météo-France La Réunion",
@@ -76,21 +81,64 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-03T12:00:00Z",
+   "updated": "2026-12-03T18:00:00Z",
    "track": [
     {
      "t": "2026-12-03T12:00:00Z",
      "lat": -10.2,
      "lon": 175.4,
-     "kt": 35,
-     "hpa": 1003
+     "kt": 35
+    },
+    {
+     "t": "2026-12-03T18:00:00Z",
+     "lat": -10.6,
+     "lon": 174.9,
+     "kt": 40,
+     "hpa": 1000
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/12/atmos/gfs.t12z.syndata.tcvitals.tm00",
+   "forecast": [
+    {
+     "h": 6,
+     "lat": -10.9,
+     "lon": 173.6,
+     "kt": 40
+    },
+    {
+     "h": 18,
+     "lat": -11.2,
+     "lon": 171.8,
+     "kt": 40
+    },
+    {
+     "h": 30,
+     "lat": -11.4,
+     "lon": 169.9,
+     "kt": 35
+    },
+    {
+     "h": 42,
+     "lat": -11.8,
+     "lon": 168.4,
+     "kt": 35
+    },
+    {
+     "h": 54,
+     "lat": -12.1,
+     "lon": 167.3,
+     "kt": 30
+    },
+    {
+     "h": 66,
+     "lat": -12.4,
+     "lon": 166.4,
+     "kt": 25
+    }
+   ],
+   "forecastIssued": "2026-12-03T12:00:00Z",
+   "forecastBase": "2026-12-03T18:00:00Z",
+   "source": "JTWC via GDACS + NOAA tcvitals",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001354",
    "authority": "JTWC",
    "official": [
     "Fiji Meteorological Service",
@@ -100,11 +148,11 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Thu, 03 Dec 2026 15:06:00 GMT"
+    "modified": "Thu, 03 Dec 2026 19:51:33 GMT"
    },
    "codes": {
     "atcf": "sh062026",
-    "gdacs": null,
+    "gdacs": 1001354,
     "code": "06P"
    }
   }
