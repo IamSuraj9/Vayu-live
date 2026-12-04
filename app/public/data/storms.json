@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-03T18:00:00Z",
- "fetchedAt": "2026-12-04T00:20:11Z",
+ "snapshot": "2026-12-04T00:00:00Z",
+ "fetchedAt": "2026-12-04T03:20:10Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-03T18:00:00Z",
+   "cycle": "2026-12-04T00:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261204/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -31,7 +31,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-03T18:00:00Z",
+   "updated": "2026-12-04T00:00:00Z",
    "track": [
     {
      "t": "2026-12-03T06:00:00Z",
@@ -53,13 +53,20 @@
      "lon": 89.2,
      "kt": 50,
      "hpa": 997
+    },
+    {
+     "t": "2026-12-04T00:00:00Z",
+     "lat": -5.8,
+     "lon": 88.5,
+     "kt": 75,
+     "hpa": 982
     }
    ],
    "forecast": [],
    "forecastIssued": null,
    "forecastBase": null,
    "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261203/18/atmos/gfs.t18z.syndata.tcvitals.tm00",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261204/00/atmos/gfs.t00z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "Météo-France La Réunion",
@@ -75,13 +82,13 @@
   },
   {
    "id": "sh062026",
-   "name": "Six",
-   "rawName": "SIX",
+   "name": "Xavier",
+   "rawName": "XAVIER",
    "kind": "cyclone",
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-03T18:00:00Z",
+   "updated": "2026-12-04T00:00:00Z",
    "track": [
     {
      "t": "2026-12-03T12:00:00Z",
@@ -95,48 +102,49 @@
      "lon": 174.9,
      "kt": 40,
      "hpa": 1000
+    },
+    {
+     "t": "2026-12-04T00:00:00Z",
+     "lat": -10.7,
+     "lon": 174.0,
+     "kt": 45,
+     "hpa": 998
     }
    ],
    "forecast": [
     {
-     "h": 6,
-     "lat": -10.9,
-     "lon": 173.6,
-     "kt": 40
-    },
-    {
-     "h": 18,
+     "h": 12,
      "lat": -11.2,
-     "lon": 171.8,
+     "lon": 172.3,
+     "kt": 45
+    },
+    {
+     "h": 24,
+     "lat": -11.4,
+     "lon": 170.6,
      "kt": 40
     },
     {
-     "h": 30,
-     "lat": -11.4,
-     "lon": 169.9,
-     "kt": 35
+     "h": 36,
+     "lat": -11.6,
+     "lon": 169.2,
+     "kt": 40
     },
     {
-     "h": 42,
+     "h": 48,
      "lat": -11.8,
-     "lon": 168.4,
+     "lon": 167.9,
      "kt": 35
     },
     {
-     "h": 54,
-     "lat": -12.1,
-     "lon": 167.3,
+     "h": 60,
+     "lat": -12.0,
+     "lon": 166.7,
      "kt": 30
-    },
-    {
-     "h": 66,
-     "lat": -12.4,
-     "lon": 166.4,
-     "kt": 25
     }
    ],
-   "forecastIssued": "2026-12-03T12:00:00Z",
-   "forecastBase": "2026-12-03T18:00:00Z",
+   "forecastIssued": "2026-12-04T00:00:00Z",
+   "forecastBase": "2026-12-04T00:00:00Z",
    "source": "JTWC via GDACS + NOAA tcvitals",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001354",
    "authority": "JTWC",
@@ -148,7 +156,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Thu, 03 Dec 2026 23:35:09 GMT"
+    "modified": "Fri, 04 Dec 2026 03:06:45 GMT"
    },
    "codes": {
     "atcf": "sh062026",
