@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-04T06:00:00Z",
- "fetchedAt": "2026-12-04T09:20:14Z",
+ "fetchedAt": "2026-12-04T12:20:09Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -165,7 +165,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Fri, 04 Dec 2026 09:06:41 GMT"
+    "modified": "Fri, 04 Dec 2026 10:05:25 GMT"
    },
    "codes": {
     "atcf": "sh052026",
@@ -255,7 +255,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Fri, 04 Dec 2026 08:22:29 GMT"
+    "modified": "Fri, 04 Dec 2026 11:09:46 GMT"
    },
    "codes": {
     "atcf": "sh062026",
