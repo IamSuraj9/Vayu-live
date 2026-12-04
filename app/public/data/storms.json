@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-03T18:00:00Z",
- "fetchedAt": "2026-12-03T21:20:10Z",
+ "fetchedAt": "2026-12-04T00:20:11Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -148,7 +148,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Thu, 03 Dec 2026 19:51:33 GMT"
+    "modified": "Thu, 03 Dec 2026 23:35:09 GMT"
    },
    "codes": {
     "atcf": "sh062026",
