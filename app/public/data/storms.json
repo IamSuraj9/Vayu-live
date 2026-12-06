@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-05T18:00:00Z",
- "fetchedAt": "2026-12-05T21:20:08Z",
+ "fetchedAt": "2026-12-06T00:08:13Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -207,7 +207,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Sat, 05 Dec 2026 20:06:45 GMT"
+    "modified": "Sat, 05 Dec 2026 23:50:19 GMT"
    },
    "codes": {
     "atcf": "sh052026",
@@ -221,7 +221,7 @@
    "rawName": "XAVIER",
    "kind": "cyclone",
    "basin": "South Pacific",
-   "status": "active",
+   "status": "ended",
    "stale": false,
    "updated": "2026-12-05T12:00:00Z",
    "track": [
