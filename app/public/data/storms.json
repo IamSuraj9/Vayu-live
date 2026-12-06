@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-06T12:00:00Z",
- "fetchedAt": "2026-12-06T17:55:02Z",
+ "snapshot": "2026-12-06T18:00:00Z",
+ "fetchedAt": "2026-12-06T21:20:09Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-06T12:00:00Z",
+   "cycle": "2026-12-06T18:00:00Z",
    "storms": 1,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261206/12/atmos/gfs.t12z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261206/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -31,7 +31,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-06T12:00:00Z",
+   "updated": "2026-12-06T18:00:00Z",
    "track": [
     {
      "t": "2026-12-02T12:00:00Z",
@@ -140,83 +140,90 @@
     },
     {
      "t": "2026-12-06T06:00:00Z",
-     "lat": -5.0,
-     "lon": 84.23,
+     "lat": -4.96,
+     "lon": 84.2,
      "kt": 90,
      "hpa": 970
     },
     {
      "t": "2026-12-06T12:00:00Z",
      "lat": -4.88,
-     "lon": 83.8,
+     "lon": 83.77,
      "kt": 95,
      "hpa": 966
+    },
+    {
+     "t": "2026-12-06T18:00:00Z",
+     "lat": -4.81,
+     "lon": 83.44,
+     "kt": 90,
+     "hpa": 969
     }
    ],
    "forecast": [
     {
      "h": 12,
-     "lat": -4.85,
-     "lon": 83.35,
-     "kt": 110
+     "lat": -5.04,
+     "lon": 82.99,
+     "kt": 95
     },
     {
      "h": 24,
-     "lat": -5.26,
-     "lon": 82.78,
-     "kt": 115
+     "lat": -5.49,
+     "lon": 82.41,
+     "kt": 110
     },
     {
      "h": 36,
-     "lat": -5.88,
-     "lon": 82.08,
-     "kt": 110
+     "lat": -6.21,
+     "lon": 81.6,
+     "kt": 115
     },
     {
      "h": 48,
-     "lat": -6.58,
-     "lon": 81.31,
-     "kt": 105
+     "lat": -6.93,
+     "lon": 81.02,
+     "kt": 115
     },
     {
      "h": 60,
-     "lat": -7.25,
-     "lon": 80.72,
-     "kt": 105
-    },
-    {
-     "h": 72,
-     "lat": -7.88,
-     "lon": 80.14,
-     "kt": 110
-    },
-    {
-     "h": 84,
-     "lat": -8.38,
-     "lon": 79.44,
-     "kt": 115
-    },
-    {
-     "h": 96,
-     "lat": -8.92,
-     "lon": 78.48,
-     "kt": 115
-    },
-    {
-     "h": 108,
-     "lat": -9.61,
-     "lon": 77.29,
+     "lat": -7.55,
+     "lon": 80.42,
      "kt": 120
     },
     {
-     "h": 120,
-     "lat": -10.41,
-     "lon": 75.94,
+     "h": 72,
+     "lat": -8.37,
+     "lon": 79.84,
+     "kt": 120
+    },
+    {
+     "h": 84,
+     "lat": -8.92,
+     "lon": 78.99,
+     "kt": 120
+    },
+    {
+     "h": 96,
+     "lat": -9.55,
+     "lon": 78.01,
+     "kt": 120
+    },
+    {
+     "h": 108,
+     "lat": -10.29,
+     "lon": 76.8,
      "kt": 125
+    },
+    {
+     "h": 120,
+     "lat": -11.21,
+     "lon": 75.47,
+     "kt": 130
     }
    ],
-   "forecastIssued": "2026-12-06T12:00:00Z",
-   "forecastBase": "2026-12-06T12:00:00Z",
+   "forecastIssued": "2026-12-06T18:00:00Z",
+   "forecastBase": "2026-12-06T18:00:00Z",
    "source": "RSMC via GDACS",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
    "authority": "RSMC",
@@ -228,7 +235,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Sun, 06 Dec 2026 14:20:28 GMT"
+    "modified": "Sun, 06 Dec 2026 20:07:11 GMT"
    },
    "codes": {
     "atcf": "sh052026",
