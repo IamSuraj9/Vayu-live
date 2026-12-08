@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-08T12:00:00Z",
- "fetchedAt": "2026-12-08T21:20:09Z",
+ "snapshot": "2026-12-08T18:00:00Z",
+ "fetchedAt": "2026-12-08T23:35:17Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,19 +9,16 @@
    "errors": []
   },
   "gdacs": {
-   "ok": false,
+   "ok": true,
    "events": 2,
-   "used": 0,
-   "errors": [
-    "SIX-26: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001355&episodeid=3 (The read operation timed out)",
-    "BERTRAND-27: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001353&episodeid=26 (The read operation timed out)"
-   ]
+   "used": 2,
+   "errors": []
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-08T12:00:00Z",
+   "cycle": "2026-12-08T18:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261208/12/atmos/gfs.t12z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261208/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -34,7 +31,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-08T12:00:00Z",
+   "updated": "2026-12-08T18:00:00Z",
    "track": [
     {
      "t": "2026-12-02T12:00:00Z",
@@ -206,18 +203,86 @@
     },
     {
      "t": "2026-12-08T12:00:00Z",
-     "lat": -6.7,
-     "lon": 80.7,
+     "lat": -6.62,
+     "lon": 80.79,
      "kt": 120,
-     "hpa": 941
+     "hpa": 949
+    },
+    {
+     "t": "2026-12-08T18:00:00Z",
+     "lat": -6.84,
+     "lon": 80.48,
+     "kt": 120,
+     "hpa": 947
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261208/12/atmos/gfs.t12z.syndata.tcvitals.tm00",
-   "authority": "JTWC",
+   "forecast": [
+    {
+     "h": 12,
+     "lat": -7.5,
+     "lon": 79.79,
+     "kt": 120
+    },
+    {
+     "h": 24,
+     "lat": -8.07,
+     "lon": 79.04,
+     "kt": 125
+    },
+    {
+     "h": 36,
+     "lat": -8.51,
+     "lon": 78.23,
+     "kt": 120
+    },
+    {
+     "h": 48,
+     "lat": -9.23,
+     "lon": 77.13,
+     "kt": 125
+    },
+    {
+     "h": 60,
+     "lat": -10.2,
+     "lon": 75.77,
+     "kt": 130
+    },
+    {
+     "h": 72,
+     "lat": -11.48,
+     "lon": 74.2,
+     "kt": 130
+    },
+    {
+     "h": 84,
+     "lat": -12.69,
+     "lon": 72.52,
+     "kt": 130
+    },
+    {
+     "h": 96,
+     "lat": -13.74,
+     "lon": 70.95,
+     "kt": 130
+    },
+    {
+     "h": 108,
+     "lat": -14.97,
+     "lon": 69.55,
+     "kt": 130
+    },
+    {
+     "h": 120,
+     "lat": -16.52,
+     "lon": 68.48,
+     "kt": 125
+    }
+   ],
+   "forecastIssued": "2026-12-08T18:00:00Z",
+   "forecastBase": "2026-12-08T18:00:00Z",
+   "source": "RSMC via GDACS",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "authority": "RSMC",
    "official": [
     "Météo-France La Réunion",
     "https://meteofrance.re/fr/cyclone"
@@ -226,11 +291,11 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Tue, 08 Dec 2026 14:21:04 GMT"
+    "modified": "Tue, 08 Dec 2026 20:50:07 GMT"
    },
    "codes": {
     "atcf": "sh052026",
-    "gdacs": null,
+    "gdacs": 1001353,
     "code": "05S"
    }
   },
@@ -242,7 +307,7 @@
    "basin": "Bay of Bengal",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-08T12:00:00Z",
+   "updated": "2026-12-08T18:00:00Z",
    "track": [
     {
      "t": "2026-12-08T06:00:00Z",
@@ -254,15 +319,70 @@
      "t": "2026-12-08T12:00:00Z",
      "lat": 3.4,
      "lon": 80.1,
-     "kt": 40,
-     "hpa": 999
+     "kt": 40
+    },
+    {
+     "t": "2026-12-08T18:00:00Z",
+     "lat": 3.3,
+     "lon": 79.6,
+     "kt": 45,
+     "hpa": 996
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261208/12/atmos/gfs.t12z.syndata.tcvitals.tm00",
+   "forecast": [
+    {
+     "h": 12,
+     "lat": 2.8,
+     "lon": 78.7,
+     "kt": 55
+    },
+    {
+     "h": 24,
+     "lat": 2.6,
+     "lon": 77.5,
+     "kt": 65
+    },
+    {
+     "h": 36,
+     "lat": 2.7,
+     "lon": 76.1,
+     "kt": 70
+    },
+    {
+     "h": 48,
+     "lat": 2.9,
+     "lon": 74.6,
+     "kt": 70
+    },
+    {
+     "h": 60,
+     "lat": 3.2,
+     "lon": 73.1,
+     "kt": 55
+    },
+    {
+     "h": 72,
+     "lat": 3.5,
+     "lon": 71.8,
+     "kt": 50
+    },
+    {
+     "h": 96,
+     "lat": 3.9,
+     "lon": 69.7,
+     "kt": 40
+    },
+    {
+     "h": 120,
+     "lat": 3.3,
+     "lon": 67.0,
+     "kt": 30
+    }
+   ],
+   "forecastIssued": "2026-12-08T18:00:00Z",
+   "forecastBase": "2026-12-08T18:00:00Z",
+   "source": "JTWC via GDACS + NOAA tcvitals",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
    "authority": "JTWC",
    "official": [
     "IMD (India Meteorological Department)",
@@ -270,13 +390,13 @@
    ],
    "windAvg": "1-minute",
    "people": {
-    "count": 0,
+    "count": 2764,
     "alert": "Green",
-    "modified": "Tue, 08 Dec 2026 17:05:19 GMT"
+    "modified": "Tue, 08 Dec 2026 22:50:08 GMT"
    },
    "codes": {
     "atcf": "io062026",
-    "gdacs": null,
+    "gdacs": 1001355,
     "code": "06B"
    }
   }
