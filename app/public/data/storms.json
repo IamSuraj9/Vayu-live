@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-07T18:00:00Z",
- "fetchedAt": "2026-12-07T21:20:12Z",
+ "fetchedAt": "2026-12-08T00:20:10Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,16 +9,18 @@
    "errors": []
   },
   "gdacs": {
-   "ok": true,
+   "ok": false,
    "events": 1,
-   "used": 1,
-   "errors": []
+   "used": 0,
+   "errors": [
+    "BERTRAND-27: https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001353&episodeid=22: The read operation timed out"
+   ]
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-07T12:00:00Z",
+   "cycle": "2026-12-07T18:00:00Z",
    "storms": 1,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261207/12/atmos/gfs.t12z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261207/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -182,79 +184,18 @@
     },
     {
      "t": "2026-12-07T18:00:00Z",
-     "lat": -5.52,
-     "lon": 82.87,
-     "kt": 115,
-     "hpa": 950
+     "lat": -5.5,
+     "lon": 82.8,
+     "kt": 120,
+     "hpa": 940
     }
    ],
-   "forecast": [
-    {
-     "h": 12,
-     "lat": -6.27,
-     "lon": 81.86,
-     "kt": 115
-    },
-    {
-     "h": 24,
-     "lat": -7.05,
-     "lon": 80.92,
-     "kt": 115
-    },
-    {
-     "h": 36,
-     "lat": -7.73,
-     "lon": 80.09,
-     "kt": 115
-    },
-    {
-     "h": 48,
-     "lat": -8.35,
-     "lon": 79.2,
-     "kt": 120
-    },
-    {
-     "h": 60,
-     "lat": -8.95,
-     "lon": 78.26,
-     "kt": 120
-    },
-    {
-     "h": 72,
-     "lat": -9.59,
-     "lon": 77.21,
-     "kt": 125
-    },
-    {
-     "h": 84,
-     "lat": -10.41,
-     "lon": 75.99,
-     "kt": 125
-    },
-    {
-     "h": 96,
-     "lat": -11.34,
-     "lon": 74.6,
-     "kt": 130
-    },
-    {
-     "h": 108,
-     "lat": -12.42,
-     "lon": 72.9,
-     "kt": 130
-    },
-    {
-     "h": 120,
-     "lat": -13.45,
-     "lon": 71.19,
-     "kt": 130
-    }
-   ],
-   "forecastIssued": "2026-12-07T18:00:00Z",
-   "forecastBase": "2026-12-07T18:00:00Z",
-   "source": "RSMC via GDACS",
-   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-   "authority": "RSMC",
+   "forecast": [],
+   "forecastIssued": null,
+   "forecastBase": null,
+   "source": "NOAA tcvitals",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261207/18/atmos/gfs.t18z.syndata.tcvitals.tm00",
+   "authority": "JTWC",
    "official": [
     "Météo-France La Réunion",
     "https://meteofrance.re/fr/cyclone"
@@ -267,7 +208,7 @@
    },
    "codes": {
     "atcf": "sh052026",
-    "gdacs": 1001353,
+    "gdacs": null,
     "code": "05S"
    }
   }
