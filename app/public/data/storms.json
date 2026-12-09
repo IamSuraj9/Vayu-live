@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-09T12:00:00Z",
- "fetchedAt": "2026-12-09T18:20:10Z",
+ "fetchedAt": "2026-12-09T21:20:10Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -11,10 +11,9 @@
   "gdacs": {
    "ok": false,
    "events": 2,
-   "used": 0,
+   "used": 1,
    "errors": [
-    "KAANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001355&episodeid=5 (The read operation timed out)",
-    "BERTRAND-27: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001353&episodeid=28 (The read operation timed out)"
+    "KAANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001355&episodeid=5 (The read operation timed out)"
    ]
   },
   "tcvitals": {
@@ -240,12 +239,73 @@
      "hpa": 939
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261209/12/atmos/gfs.t12z.syndata.tcvitals.tm00",
-   "authority": "JTWC",
+   "forecast": [
+    {
+     "h": 6,
+     "lat": -7.88,
+     "lon": 79.19,
+     "kt": 120
+    },
+    {
+     "h": 18,
+     "lat": -8.4,
+     "lon": 78.36,
+     "kt": 125
+    },
+    {
+     "h": 30,
+     "lat": -9.11,
+     "lon": 77.25,
+     "kt": 130
+    },
+    {
+     "h": 42,
+     "lat": -10.07,
+     "lon": 75.88,
+     "kt": 130
+    },
+    {
+     "h": 54,
+     "lat": -11.3,
+     "lon": 74.28,
+     "kt": 130
+    },
+    {
+     "h": 66,
+     "lat": -12.57,
+     "lon": 72.6,
+     "kt": 130
+    },
+    {
+     "h": 78,
+     "lat": -13.73,
+     "lon": 70.89,
+     "kt": 130
+    },
+    {
+     "h": 90,
+     "lat": -14.95,
+     "lon": 69.57,
+     "kt": 130
+    },
+    {
+     "h": 102,
+     "lat": -16.32,
+     "lon": 68.76,
+     "kt": 125
+    },
+    {
+     "h": 114,
+     "lat": -17.81,
+     "lon": 68.36,
+     "kt": 110
+    }
+   ],
+   "forecastIssued": "2026-12-09T06:00:00Z",
+   "forecastBase": "2026-12-09T12:00:00Z",
+   "source": "RSMC via GDACS + NOAA tcvitals",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "authority": "RSMC",
    "official": [
     "Météo-France La Réunion",
     "https://meteofrance.re/fr/cyclone"
@@ -254,11 +314,11 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Wed, 09 Dec 2026 15:05:56 GMT"
+    "modified": "Wed, 09 Dec 2026 21:07:03 GMT"
    },
    "codes": {
     "atcf": "sh052026",
-    "gdacs": null,
+    "gdacs": 1001353,
     "code": "05S"
    }
   },
