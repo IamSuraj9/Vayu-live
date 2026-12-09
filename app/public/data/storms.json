@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-08T18:00:00Z",
- "fetchedAt": "2026-12-08T23:35:17Z",
+ "snapshot": "2026-12-09T00:00:00Z",
+ "fetchedAt": "2026-12-09T03:20:15Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -31,7 +31,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-08T18:00:00Z",
+   "updated": "2026-12-09T00:00:00Z",
    "track": [
     {
      "t": "2026-12-02T12:00:00Z",
@@ -203,83 +203,90 @@
     },
     {
      "t": "2026-12-08T12:00:00Z",
-     "lat": -6.62,
-     "lon": 80.79,
+     "lat": -6.58,
+     "lon": 80.74,
      "kt": 120,
      "hpa": 949
     },
     {
      "t": "2026-12-08T18:00:00Z",
-     "lat": -6.84,
-     "lon": 80.48,
+     "lat": -6.77,
+     "lon": 80.39,
      "kt": 120,
      "hpa": 947
+    },
+    {
+     "t": "2026-12-09T00:00:00Z",
+     "lat": -7.1,
+     "lon": 80.21,
+     "kt": 125,
+     "hpa": 936
     }
    ],
    "forecast": [
     {
      "h": 12,
-     "lat": -7.5,
-     "lon": 79.79,
+     "lat": -7.8,
+     "lon": 79.5,
      "kt": 120
     },
     {
      "h": 24,
-     "lat": -8.07,
-     "lon": 79.04,
+     "lat": -8.34,
+     "lon": 78.58,
      "kt": 125
     },
     {
      "h": 36,
-     "lat": -8.51,
-     "lon": 78.23,
+     "lat": -8.9,
+     "lon": 77.59,
      "kt": 120
     },
     {
      "h": 48,
-     "lat": -9.23,
-     "lon": 77.13,
+     "lat": -9.76,
+     "lon": 76.26,
      "kt": 125
     },
     {
      "h": 60,
-     "lat": -10.2,
-     "lon": 75.77,
+     "lat": -10.8,
+     "lon": 74.75,
      "kt": 130
     },
     {
      "h": 72,
-     "lat": -11.48,
-     "lon": 74.2,
+     "lat": -12.06,
+     "lon": 73.19,
      "kt": 130
     },
     {
      "h": 84,
-     "lat": -12.69,
-     "lon": 72.52,
+     "lat": -13.33,
+     "lon": 71.55,
      "kt": 130
     },
     {
      "h": 96,
-     "lat": -13.74,
-     "lon": 70.95,
+     "lat": -14.6,
+     "lon": 70.18,
      "kt": 130
     },
     {
      "h": 108,
-     "lat": -14.97,
-     "lon": 69.55,
-     "kt": 130
+     "lat": -15.96,
+     "lon": 68.94,
+     "kt": 125
     },
     {
      "h": 120,
-     "lat": -16.52,
-     "lon": 68.48,
-     "kt": 125
+     "lat": -17.51,
+     "lon": 68.3,
+     "kt": 115
     }
    ],
-   "forecastIssued": "2026-12-08T18:00:00Z",
-   "forecastBase": "2026-12-08T18:00:00Z",
+   "forecastIssued": "2026-12-09T00:00:00Z",
+   "forecastBase": "2026-12-09T00:00:00Z",
    "source": "RSMC via GDACS",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
    "authority": "RSMC",
@@ -291,7 +298,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Tue, 08 Dec 2026 20:50:07 GMT"
+    "modified": "Wed, 09 Dec 2026 02:35:07 GMT"
    },
    "codes": {
     "atcf": "sh052026",
@@ -301,13 +308,13 @@
   },
   {
    "id": "io062026",
-   "name": "Six",
-   "rawName": "SIX",
+   "name": "Kaani",
+   "rawName": "KAANI",
    "kind": "cyclone",
    "basin": "Bay of Bengal",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-08T18:00:00Z",
+   "updated": "2026-12-09T00:00:00Z",
    "track": [
     {
      "t": "2026-12-08T06:00:00Z",
@@ -325,63 +332,62 @@
      "t": "2026-12-08T18:00:00Z",
      "lat": 3.3,
      "lon": 79.6,
-     "kt": 45,
-     "hpa": 996
+     "kt": 45
+    },
+    {
+     "t": "2026-12-09T00:00:00Z",
+     "lat": 2.8,
+     "lon": 79.1,
+     "kt": 45
     }
    ],
    "forecast": [
     {
      "h": 12,
-     "lat": 2.8,
-     "lon": 78.7,
+     "lat": 2.4,
+     "lon": 78.1,
      "kt": 55
     },
     {
      "h": 24,
-     "lat": 2.6,
-     "lon": 77.5,
+     "lat": 2.4,
+     "lon": 76.5,
      "kt": 65
     },
     {
      "h": 36,
-     "lat": 2.7,
-     "lon": 76.1,
+     "lat": 2.6,
+     "lon": 74.8,
      "kt": 70
     },
     {
      "h": 48,
      "lat": 2.9,
-     "lon": 74.6,
-     "kt": 70
+     "lon": 73.4,
+     "kt": 65
     },
     {
      "h": 60,
      "lat": 3.2,
-     "lon": 73.1,
+     "lon": 71.7,
      "kt": 55
     },
     {
      "h": 72,
      "lat": 3.5,
-     "lon": 71.8,
-     "kt": 50
+     "lon": 70.1,
+     "kt": 45
     },
     {
      "h": 96,
      "lat": 3.9,
-     "lon": 69.7,
-     "kt": 40
-    },
-    {
-     "h": 120,
-     "lat": 3.3,
-     "lon": 67.0,
+     "lon": 67.1,
      "kt": 30
     }
    ],
-   "forecastIssued": "2026-12-08T18:00:00Z",
-   "forecastBase": "2026-12-08T18:00:00Z",
-   "source": "JTWC via GDACS + NOAA tcvitals",
+   "forecastIssued": "2026-12-09T00:00:00Z",
+   "forecastBase": "2026-12-09T00:00:00Z",
+   "source": "JTWC via GDACS",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
    "authority": "JTWC",
    "official": [
@@ -390,13 +396,49 @@
    ],
    "windAvg": "1-minute",
    "people": {
-    "count": 2764,
+    "count": 10614,
     "alert": "Green",
-    "modified": "Tue, 08 Dec 2026 22:50:08 GMT"
+    "modified": "Wed, 09 Dec 2026 02:37:12 GMT"
    },
    "codes": {
     "atcf": "io062026",
     "gdacs": 1001355,
+    "code": null
+   }
+  },
+  {
+   "id": "io062026",
+   "name": "Six",
+   "rawName": "SIX",
+   "kind": "cyclone",
+   "basin": "Bay of Bengal",
+   "status": "active",
+   "stale": false,
+   "updated": "2026-12-08T18:00:00Z",
+   "track": [
+    {
+     "t": "2026-12-08T18:00:00Z",
+     "lat": 3.3,
+     "lon": 79.6,
+     "kt": 45,
+     "hpa": 996
+    }
+   ],
+   "forecast": [],
+   "forecastIssued": null,
+   "forecastBase": null,
+   "source": "NOAA tcvitals",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261208/18/atmos/gfs.t18z.syndata.tcvitals.tm00",
+   "authority": "JTWC",
+   "official": [
+    "IMD (India Meteorological Department)",
+    "https://mausam.imd.gov.in/"
+   ],
+   "windAvg": "1-minute",
+   "people": null,
+   "codes": {
+    "atcf": "io062026",
+    "gdacs": null,
     "code": "06B"
    }
   }
