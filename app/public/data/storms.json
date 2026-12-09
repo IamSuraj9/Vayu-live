@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-09T00:00:00Z",
- "fetchedAt": "2026-12-09T03:20:15Z",
+ "fetchedAt": "2026-12-09T06:20:11Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-08T18:00:00Z",
+   "cycle": "2026-12-09T00:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261208/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261209/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -338,7 +338,8 @@
      "t": "2026-12-09T00:00:00Z",
      "lat": 2.8,
      "lon": 79.1,
-     "kt": 45
+     "kt": 45,
+     "hpa": 996
     }
    ],
    "forecast": [
@@ -387,7 +388,7 @@
    ],
    "forecastIssued": "2026-12-09T00:00:00Z",
    "forecastBase": "2026-12-09T00:00:00Z",
-   "source": "JTWC via GDACS",
+   "source": "JTWC via GDACS + NOAA tcvitals",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
    "authority": "JTWC",
    "official": [
@@ -398,47 +399,11 @@
    "people": {
     "count": 10614,
     "alert": "Green",
-    "modified": "Wed, 09 Dec 2026 02:37:12 GMT"
+    "modified": "Wed, 09 Dec 2026 03:50:11 GMT"
    },
    "codes": {
     "atcf": "io062026",
     "gdacs": 1001355,
-    "code": null
-   }
-  },
-  {
-   "id": "io062026",
-   "name": "Six",
-   "rawName": "SIX",
-   "kind": "cyclone",
-   "basin": "Bay of Bengal",
-   "status": "active",
-   "stale": false,
-   "updated": "2026-12-08T18:00:00Z",
-   "track": [
-    {
-     "t": "2026-12-08T18:00:00Z",
-     "lat": 3.3,
-     "lon": 79.6,
-     "kt": 45,
-     "hpa": 996
-    }
-   ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261208/18/atmos/gfs.t18z.syndata.tcvitals.tm00",
-   "authority": "JTWC",
-   "official": [
-    "IMD (India Meteorological Department)",
-    "https://mausam.imd.gov.in/"
-   ],
-   "windAvg": "1-minute",
-   "people": null,
-   "codes": {
-    "atcf": "io062026",
-    "gdacs": null,
     "code": "06B"
    }
   }
