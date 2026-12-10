@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-10T06:00:00Z",
- "fetchedAt": "2026-12-10T12:20:11Z",
+ "fetchedAt": "2026-12-10T15:20:09Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,12 +9,10 @@
    "errors": []
   },
   "gdacs": {
-   "ok": false,
+   "ok": true,
    "events": 2,
-   "used": 1,
-   "errors": [
-    "KAANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001355&episodeid=5 (The read operation timed out)"
-   ]
+   "used": 2,
+   "errors": []
   },
   "tcvitals": {
    "ok": true,
@@ -323,7 +321,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Thu, 10 Dec 2026 12:09:24 GMT"
+    "modified": "Thu, 10 Dec 2026 15:11:11 GMT"
    },
    "codes": {
     "atcf": "sh052026",
@@ -400,11 +398,42 @@
      "hpa": 988
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261210/06/atmos/gfs.t06z.syndata.tcvitals.tm00",
+   "forecast": [
+    {
+     "h": 12,
+     "lat": 1.3,
+     "lon": 74.6,
+     "kt": 65
+    },
+    {
+     "h": 24,
+     "lat": 1.7,
+     "lon": 72.9,
+     "kt": 60
+    },
+    {
+     "h": 36,
+     "lat": 2.1,
+     "lon": 71.1,
+     "kt": 50
+    },
+    {
+     "h": 48,
+     "lat": 2.6,
+     "lon": 69.3,
+     "kt": 40
+    },
+    {
+     "h": 72,
+     "lat": 2.5,
+     "lon": 66.5,
+     "kt": 30
+    }
+   ],
+   "forecastIssued": "2026-12-09T06:00:00Z",
+   "forecastBase": "2026-12-10T06:00:00Z",
+   "source": "JTWC via GDACS + NOAA tcvitals",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
    "authority": "JTWC",
    "official": [
     "IMD (India Meteorological Department)",
@@ -414,11 +443,11 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Thu, 10 Dec 2026 09:12:06 GMT"
+    "modified": "Thu, 10 Dec 2026 15:11:32 GMT"
    },
    "codes": {
     "atcf": "io062026",
-    "gdacs": null,
+    "gdacs": 1001355,
     "code": "06B"
    }
   }
