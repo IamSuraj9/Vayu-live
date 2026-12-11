@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-10T12:00:00Z",
- "fetchedAt": "2026-12-10T21:20:13Z",
+ "snapshot": "2026-12-10T18:00:00Z",
+ "fetchedAt": "2026-12-11T00:20:16Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -18,9 +18,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-10T12:00:00Z",
+   "cycle": "2026-12-10T18:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261210/12/atmos/gfs.t12z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261210/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -33,7 +33,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-10T12:00:00Z",
+   "updated": "2026-12-10T18:00:00Z",
    "track": [
     {
      "t": "2026-12-02T12:00:00Z",
@@ -265,6 +265,13 @@
      "lon": 78.0,
      "kt": 80,
      "hpa": 974
+    },
+    {
+     "t": "2026-12-10T18:00:00Z",
+     "lat": -8.6,
+     "lon": 77.4,
+     "kt": 105,
+     "hpa": 957
     }
    ],
    "forecast": [],
@@ -281,7 +288,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Thu, 10 Dec 2026 21:12:06 GMT"
+    "modified": "Fri, 11 Dec 2026 00:11:46 GMT"
    },
    "codes": {
     "atcf": "sh052026",
@@ -297,7 +304,7 @@
    "basin": "Arabian Sea",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-10T12:00:00Z",
+   "updated": "2026-12-10T18:00:00Z",
    "track": [
     {
      "t": "2026-12-08T06:00:00Z",
@@ -363,13 +370,20 @@
      "lon": 74.3,
      "kt": 60,
      "hpa": 989
+    },
+    {
+     "t": "2026-12-10T18:00:00Z",
+     "lat": 1.9,
+     "lon": 73.7,
+     "kt": 45,
+     "hpa": 997
     }
    ],
    "forecast": [],
    "forecastIssued": null,
    "forecastBase": null,
    "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261210/12/atmos/gfs.t12z.syndata.tcvitals.tm00",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261210/18/atmos/gfs.t18z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "IMD (India Meteorological Department)",
