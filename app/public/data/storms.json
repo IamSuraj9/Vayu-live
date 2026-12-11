@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-11T06:00:00Z",
- "fetchedAt": "2026-12-11T12:20:11Z",
+ "snapshot": "2026-12-11T12:00:00Z",
+ "fetchedAt": "2026-12-11T15:20:20Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,12 +9,10 @@
    "errors": []
   },
   "gdacs": {
-   "ok": false,
+   "ok": true,
    "events": 2,
-   "used": 1,
-   "errors": [
-    "KAANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/export/gettimeline?id=828875 (The read operation timed out)"
-   ]
+   "used": 2,
+   "errors": []
   },
   "tcvitals": {
    "ok": true,
@@ -33,7 +31,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-11T06:00:00Z",
+   "updated": "2026-12-11T12:00:00Z",
    "track": [
     {
      "t": "2026-12-02T12:00:00Z",
@@ -275,83 +273,90 @@
     },
     {
      "t": "2026-12-11T00:00:00Z",
-     "lat": -8.91,
-     "lon": 76.67,
+     "lat": -8.9,
+     "lon": 76.68,
      "kt": 120,
      "hpa": 943
     },
     {
      "t": "2026-12-11T06:00:00Z",
      "lat": -9.35,
-     "lon": 76.0,
+     "lon": 76.03,
      "kt": 130,
      "hpa": 930
+    },
+    {
+     "t": "2026-12-11T12:00:00Z",
+     "lat": -9.98,
+     "lon": 75.19,
+     "kt": 125,
+     "hpa": 937
     }
    ],
    "forecast": [
     {
      "h": 12,
-     "lat": -10.81,
-     "lon": 74.46,
-     "kt": 120
+     "lat": -11.35,
+     "lon": 73.77,
+     "kt": 130
     },
     {
      "h": 24,
-     "lat": -12.2,
-     "lon": 72.74,
-     "kt": 120
+     "lat": -12.69,
+     "lon": 72.07,
+     "kt": 130
     },
     {
      "h": 36,
-     "lat": -13.42,
-     "lon": 71.15,
-     "kt": 125
+     "lat": -14.01,
+     "lon": 70.36,
+     "kt": 130
     },
     {
      "h": 48,
-     "lat": -14.57,
-     "lon": 69.62,
+     "lat": -15.04,
+     "lon": 69.08,
      "kt": 125
     },
     {
      "h": 60,
-     "lat": -15.77,
-     "lon": 68.57,
-     "kt": 125
+     "lat": -16.27,
+     "lon": 68.38,
+     "kt": 120
     },
     {
      "h": 72,
-     "lat": -16.98,
-     "lon": 67.92,
-     "kt": 115
+     "lat": -17.7,
+     "lon": 68.03,
+     "kt": 110
     },
     {
      "h": 84,
-     "lat": -18.52,
-     "lon": 68.01,
-     "kt": 95
+     "lat": -19.34,
+     "lon": 68.17,
+     "kt": 90
     },
     {
      "h": 96,
-     "lat": -20.54,
-     "lon": 68.62,
-     "kt": 80
+     "lat": -21.25,
+     "lon": 69.09,
+     "kt": 75
     },
     {
      "h": 108,
-     "lat": -21.94,
-     "lon": 69.8,
-     "kt": 65
+     "lat": -22.58,
+     "lon": 70.7,
+     "kt": 55
     },
     {
      "h": 120,
-     "lat": -23.17,
-     "lon": 71.66,
+     "lat": -23.58,
+     "lon": 73.17,
      "kt": 50
     }
    ],
-   "forecastIssued": "2026-12-11T06:00:00Z",
-   "forecastBase": "2026-12-11T06:00:00Z",
+   "forecastIssued": "2026-12-11T12:00:00Z",
+   "forecastBase": "2026-12-11T12:00:00Z",
    "source": "RSMC via GDACS",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
    "authority": "RSMC",
@@ -363,7 +368,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Fri, 11 Dec 2026 12:05:29 GMT"
+    "modified": "Fri, 11 Dec 2026 15:05:47 GMT"
    },
    "codes": {
     "atcf": "sh052026",
@@ -451,8 +456,7 @@
      "t": "2026-12-11T00:00:00Z",
      "lat": 2.1,
      "lon": 72.8,
-     "kt": 35,
-     "hpa": 1000
+     "kt": 35
     },
     {
      "t": "2026-12-11T06:00:00Z",
@@ -462,11 +466,24 @@
      "hpa": 1005
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261211/06/atmos/gfs.t06z.syndata.tcvitals.tm00",
+   "forecast": [
+    {
+     "h": 12,
+     "lat": 2.5,
+     "lon": 71.2,
+     "kt": 25
+    },
+    {
+     "h": 24,
+     "lat": 2.7,
+     "lon": 69.6,
+     "kt": 20
+    }
+   ],
+   "forecastIssued": "2026-12-11T06:00:00Z",
+   "forecastBase": "2026-12-11T06:00:00Z",
+   "source": "JTWC via GDACS + NOAA tcvitals",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
    "authority": "JTWC",
    "official": [
     "IMD (India Meteorological Department)",
@@ -476,11 +493,11 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Fri, 11 Dec 2026 09:05:20 GMT"
+    "modified": "Fri, 11 Dec 2026 14:35:12 GMT"
    },
    "codes": {
     "atcf": "io062026",
-    "gdacs": null,
+    "gdacs": 1001355,
     "code": "06B"
    }
   }
