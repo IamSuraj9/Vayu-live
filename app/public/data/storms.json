@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-11T12:00:00Z",
- "fetchedAt": "2026-12-11T15:20:20Z",
+ "fetchedAt": "2026-12-11T18:20:11Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-11T06:00:00Z",
+   "cycle": "2026-12-11T12:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261211/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261211/12/atmos/gfs.t12z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -368,7 +368,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Fri, 11 Dec 2026 15:05:47 GMT"
+    "modified": "Fri, 11 Dec 2026 18:05:34 GMT"
    },
    "codes": {
     "atcf": "sh052026",
@@ -382,7 +382,7 @@
    "rawName": "KAANI",
    "kind": "cyclone",
    "basin": "Arabian Sea",
-   "status": "active",
+   "status": "ended",
    "stale": false,
    "updated": "2026-12-11T06:00:00Z",
    "track": [
@@ -493,7 +493,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Fri, 11 Dec 2026 14:35:12 GMT"
+    "modified": "Fri, 11 Dec 2026 17:05:30 GMT"
    },
    "codes": {
     "atcf": "io062026",
