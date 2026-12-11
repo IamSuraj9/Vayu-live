@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-11T06:00:00Z",
- "fetchedAt": "2026-12-11T09:20:11Z",
+ "fetchedAt": "2026-12-11T12:20:11Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -13,14 +13,14 @@
    "events": 2,
    "used": 1,
    "errors": [
-    "BERTRAND-27: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001353&episodeid=36 (The read operation timed out)"
+    "KAANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/export/gettimeline?id=828875 (The read operation timed out)"
    ]
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-11T00:00:00Z",
+   "cycle": "2026-12-11T06:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261211/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261211/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -33,7 +33,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-11T00:00:00Z",
+   "updated": "2026-12-11T06:00:00Z",
    "track": [
     {
      "t": "2026-12-02T12:00:00Z",
@@ -198,7 +198,7 @@
     },
     {
      "t": "2026-12-08T06:00:00Z",
-     "lat": -6.45,
+     "lat": -6.46,
      "lon": 81.27,
      "kt": 115,
      "hpa": 950
@@ -212,8 +212,8 @@
     },
     {
      "t": "2026-12-08T18:00:00Z",
-     "lat": -6.67,
-     "lon": 80.42,
+     "lat": -6.68,
+     "lon": 80.41,
      "kt": 120,
      "hpa": 947
     },
@@ -226,67 +226,135 @@
     },
     {
      "t": "2026-12-09T06:00:00Z",
-     "lat": -7.32,
-     "lon": 79.83,
+     "lat": -7.23,
+     "lon": 79.82,
      "kt": 125,
      "hpa": 936
     },
     {
      "t": "2026-12-09T12:00:00Z",
-     "lat": -7.5,
-     "lon": 79.6,
-     "kt": 120,
-     "hpa": 939
+     "lat": -7.4,
+     "lon": 79.54,
+     "kt": 105,
+     "hpa": 947
     },
     {
      "t": "2026-12-09T18:00:00Z",
-     "lat": -7.6,
-     "lon": 79.3,
-     "kt": 105,
-     "hpa": 954
+     "lat": -7.56,
+     "lon": 79.32,
+     "kt": 95,
+     "hpa": 956
     },
     {
      "t": "2026-12-10T00:00:00Z",
-     "lat": -7.8,
-     "lon": 79.1,
-     "kt": 95,
-     "hpa": 962
+     "lat": -7.76,
+     "lon": 78.99,
+     "kt": 90,
+     "hpa": 967
     },
     {
      "t": "2026-12-10T06:00:00Z",
-     "lat": -8.1,
-     "lon": 78.6,
-     "kt": 80,
-     "hpa": 976
+     "lat": -8.06,
+     "lon": 78.57,
+     "kt": 85,
+     "hpa": 968
     },
     {
      "t": "2026-12-10T12:00:00Z",
-     "lat": -8.3,
-     "lon": 78.0,
-     "kt": 80,
-     "hpa": 974
+     "lat": -8.27,
+     "lon": 77.96,
+     "kt": 85,
+     "hpa": 968
     },
     {
      "t": "2026-12-10T18:00:00Z",
-     "lat": -8.6,
-     "lon": 77.4,
-     "kt": 105,
-     "hpa": 957
+     "lat": -8.58,
+     "lon": 77.42,
+     "kt": 95,
+     "hpa": 963
     },
     {
      "t": "2026-12-11T00:00:00Z",
-     "lat": -9.0,
-     "lon": 76.7,
-     "kt": 115,
-     "hpa": 946
+     "lat": -8.91,
+     "lon": 76.67,
+     "kt": 120,
+     "hpa": 943
+    },
+    {
+     "t": "2026-12-11T06:00:00Z",
+     "lat": -9.35,
+     "lon": 76.0,
+     "kt": 130,
+     "hpa": 930
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261211/00/atmos/gfs.t00z.syndata.tcvitals.tm00",
-   "authority": "JTWC",
+   "forecast": [
+    {
+     "h": 12,
+     "lat": -10.81,
+     "lon": 74.46,
+     "kt": 120
+    },
+    {
+     "h": 24,
+     "lat": -12.2,
+     "lon": 72.74,
+     "kt": 120
+    },
+    {
+     "h": 36,
+     "lat": -13.42,
+     "lon": 71.15,
+     "kt": 125
+    },
+    {
+     "h": 48,
+     "lat": -14.57,
+     "lon": 69.62,
+     "kt": 125
+    },
+    {
+     "h": 60,
+     "lat": -15.77,
+     "lon": 68.57,
+     "kt": 125
+    },
+    {
+     "h": 72,
+     "lat": -16.98,
+     "lon": 67.92,
+     "kt": 115
+    },
+    {
+     "h": 84,
+     "lat": -18.52,
+     "lon": 68.01,
+     "kt": 95
+    },
+    {
+     "h": 96,
+     "lat": -20.54,
+     "lon": 68.62,
+     "kt": 80
+    },
+    {
+     "h": 108,
+     "lat": -21.94,
+     "lon": 69.8,
+     "kt": 65
+    },
+    {
+     "h": 120,
+     "lat": -23.17,
+     "lon": 71.66,
+     "kt": 50
+    }
+   ],
+   "forecastIssued": "2026-12-11T06:00:00Z",
+   "forecastBase": "2026-12-11T06:00:00Z",
+   "source": "RSMC via GDACS",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "authority": "RSMC",
    "official": [
     "Météo-France La Réunion",
     "https://meteofrance.re/fr/cyclone"
@@ -295,11 +363,11 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Fri, 11 Dec 2026 03:11:39 GMT"
+    "modified": "Fri, 11 Dec 2026 12:05:29 GMT"
    },
    "codes": {
     "atcf": "sh052026",
-    "gdacs": null,
+    "gdacs": 1001353,
     "code": "05S"
    }
   },
@@ -390,27 +458,15 @@
      "t": "2026-12-11T06:00:00Z",
      "lat": 2.3,
      "lon": 72.8,
-     "kt": 25
+     "kt": 25,
+     "hpa": 1005
     }
    ],
-   "forecast": [
-    {
-     "h": 12,
-     "lat": 2.5,
-     "lon": 71.2,
-     "kt": 25
-    },
-    {
-     "h": 24,
-     "lat": 2.7,
-     "lon": 69.6,
-     "kt": 20
-    }
-   ],
-   "forecastIssued": "2026-12-11T06:00:00Z",
-   "forecastBase": "2026-12-11T06:00:00Z",
-   "source": "JTWC via GDACS + NOAA tcvitals",
-   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
+   "forecast": [],
+   "forecastIssued": null,
+   "forecastBase": null,
+   "source": "NOAA tcvitals",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261211/06/atmos/gfs.t06z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "IMD (India Meteorological Department)",
@@ -424,7 +480,7 @@
    },
    "codes": {
     "atcf": "io062026",
-    "gdacs": 1001355,
+    "gdacs": null,
     "code": "06B"
    }
   }
