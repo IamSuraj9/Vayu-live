@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-11T00:00:00Z",
- "fetchedAt": "2026-12-11T06:20:09Z",
+ "snapshot": "2026-12-11T06:00:00Z",
+ "fetchedAt": "2026-12-11T09:20:11Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,10 +9,12 @@
    "errors": []
   },
   "gdacs": {
-   "ok": true,
-   "events": 0,
-   "used": 0,
-   "errors": []
+   "ok": false,
+   "events": 2,
+   "used": 1,
+   "errors": [
+    "BERTRAND-27: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001353&episodeid=36 (The read operation timed out)"
+   ]
   },
   "tcvitals": {
    "ok": true,
@@ -309,7 +311,7 @@
    "basin": "Arabian Sea",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-11T00:00:00Z",
+   "updated": "2026-12-11T06:00:00Z",
    "track": [
     {
      "t": "2026-12-08T06:00:00Z",
@@ -375,8 +377,7 @@
      "t": "2026-12-10T18:00:00Z",
      "lat": 1.9,
      "lon": 73.7,
-     "kt": 45,
-     "hpa": 997
+     "kt": 45
     },
     {
      "t": "2026-12-11T00:00:00Z",
@@ -384,13 +385,32 @@
      "lon": 72.8,
      "kt": 35,
      "hpa": 1000
+    },
+    {
+     "t": "2026-12-11T06:00:00Z",
+     "lat": 2.3,
+     "lon": 72.8,
+     "kt": 25
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261211/00/atmos/gfs.t00z.syndata.tcvitals.tm00",
+   "forecast": [
+    {
+     "h": 12,
+     "lat": 2.5,
+     "lon": 71.2,
+     "kt": 25
+    },
+    {
+     "h": 24,
+     "lat": 2.7,
+     "lon": 69.6,
+     "kt": 20
+    }
+   ],
+   "forecastIssued": "2026-12-11T06:00:00Z",
+   "forecastBase": "2026-12-11T06:00:00Z",
+   "source": "JTWC via GDACS + NOAA tcvitals",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355",
    "authority": "JTWC",
    "official": [
     "IMD (India Meteorological Department)",
@@ -400,11 +420,11 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Fri, 11 Dec 2026 03:12:00 GMT"
+    "modified": "Fri, 11 Dec 2026 09:05:20 GMT"
    },
    "codes": {
     "atcf": "io062026",
-    "gdacs": null,
+    "gdacs": 1001355,
     "code": "06B"
    }
   }
