@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-12T06:00:00Z",
- "fetchedAt": "2026-12-12T09:20:09Z",
+ "fetchedAt": "2026-12-12T12:20:12Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,16 +9,19 @@
    "errors": []
   },
   "gdacs": {
-   "ok": true,
+   "ok": false,
    "events": 3,
-   "used": 3,
-   "errors": []
+   "used": 1,
+   "errors": [
+    "YANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001356&episodeid=2 (The read operation timed out)",
+    "KAANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/export/gettimeline?id=828875 (The read operation timed out)"
+   ]
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-12T00:00:00Z",
+   "cycle": "2026-12-12T06:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261212/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261212/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -389,7 +392,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Sat, 12 Dec 2026 07:50:39 GMT"
+    "modified": "Sat, 12 Dec 2026 10:20:32 GMT"
    },
    "codes": {
     "atcf": "sh052026",
@@ -399,8 +402,8 @@
   },
   {
    "id": "sh072026",
-   "name": "Seven",
-   "rawName": "SEVEN",
+   "name": "Yani",
+   "rawName": "YANI",
    "kind": "cyclone",
    "basin": "South Pacific",
    "status": "active",
@@ -424,63 +427,15 @@
      "t": "2026-12-12T06:00:00Z",
      "lat": -7.8,
      "lon": -170.3,
-     "kt": 45
+     "kt": 45,
+     "hpa": 995
     }
    ],
-   "forecast": [
-    {
-     "h": 12,
-     "lat": -8.2,
-     "lon": -168.8,
-     "kt": 55
-    },
-    {
-     "h": 24,
-     "lat": -8.9,
-     "lon": -167.4,
-     "kt": 65
-    },
-    {
-     "h": 36,
-     "lat": -9.7,
-     "lon": -166.5,
-     "kt": 75
-    },
-    {
-     "h": 48,
-     "lat": -10.3,
-     "lon": -166.0,
-     "kt": 75
-    },
-    {
-     "h": 60,
-     "lat": -10.9,
-     "lon": -165.9,
-     "kt": 80
-    },
-    {
-     "h": 72,
-     "lat": -11.5,
-     "lon": -165.9,
-     "kt": 80
-    },
-    {
-     "h": 96,
-     "lat": -12.1,
-     "lon": -165.8,
-     "kt": 70
-    },
-    {
-     "h": 120,
-     "lat": -12.3,
-     "lon": -165.7,
-     "kt": 50
-    }
-   ],
-   "forecastIssued": "2026-12-12T06:00:00Z",
-   "forecastBase": "2026-12-12T06:00:00Z",
-   "source": "JTWC via GDACS + NOAA tcvitals",
-   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+   "forecast": [],
+   "forecastIssued": null,
+   "forecastBase": null,
+   "source": "NOAA tcvitals",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261212/06/atmos/gfs.t06z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "Fiji Meteorological Service",
@@ -494,7 +449,7 @@
    },
    "codes": {
     "atcf": "sh072026",
-    "gdacs": 1001356,
+    "gdacs": null,
     "code": "07P"
    }
   },
@@ -505,7 +460,7 @@
    "kind": "cyclone",
    "basin": "Arabian Sea",
    "status": "ended",
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-11T06:00:00Z",
    "track": [
     {
