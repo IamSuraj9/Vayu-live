@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-13T00:00:00Z",
- "fetchedAt": "2026-12-13T03:20:08Z",
+ "fetchedAt": "2026-12-13T06:20:10Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,16 +9,19 @@
    "errors": []
   },
   "gdacs": {
-   "ok": true,
+   "ok": false,
    "events": 2,
-   "used": 2,
-   "errors": []
+   "used": 0,
+   "errors": [
+    "YANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001356&episodeid=3 (The read operation timed out)",
+    "BERTRAND-27: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001353&episodeid=43 (The read operation timed out)"
+   ]
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-12T18:00:00Z",
+   "cycle": "2026-12-13T00:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261212/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -329,79 +332,18 @@
     },
     {
      "t": "2026-12-13T00:00:00Z",
-     "lat": -13.84,
-     "lon": 69.55,
+     "lat": -14.1,
+     "lon": 69.7,
      "kt": 120,
-     "hpa": 944
+     "hpa": 941
     }
    ],
-   "forecast": [
-    {
-     "h": 12,
-     "lat": -15.05,
-     "lon": 68.37,
-     "kt": 120
-    },
-    {
-     "h": 24,
-     "lat": -16.47,
-     "lon": 67.55,
-     "kt": 120
-    },
-    {
-     "h": 36,
-     "lat": -18.46,
-     "lon": 67.24,
-     "kt": 110
-    },
-    {
-     "h": 48,
-     "lat": -20.51,
-     "lon": 67.49,
-     "kt": 90
-    },
-    {
-     "h": 60,
-     "lat": -22.35,
-     "lon": 68.45,
-     "kt": 75
-    },
-    {
-     "h": 72,
-     "lat": -23.66,
-     "lon": 70.09,
-     "kt": 65
-    },
-    {
-     "h": 84,
-     "lat": -24.37,
-     "lon": 72.36,
-     "kt": 50
-    },
-    {
-     "h": 96,
-     "lat": -24.7,
-     "lon": 75.26,
-     "kt": 45
-    },
-    {
-     "h": 108,
-     "lat": -25.25,
-     "lon": 78.47,
-     "kt": 40
-    },
-    {
-     "h": 120,
-     "lat": -25.6,
-     "lon": 80.32,
-     "kt": 40
-    }
-   ],
-   "forecastIssued": "2026-12-13T00:00:00Z",
-   "forecastBase": "2026-12-13T00:00:00Z",
-   "source": "RSMC via GDACS",
-   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
-   "authority": "RSMC",
+   "forecast": [],
+   "forecastIssued": null,
+   "forecastBase": null,
+   "source": "NOAA tcvitals",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/00/atmos/gfs.t00z.syndata.tcvitals.tm00",
+   "authority": "JTWC",
    "official": [
     "Météo-France La Réunion",
     "https://meteofrance.re/fr/cyclone"
@@ -414,7 +356,7 @@
    },
    "codes": {
     "atcf": "sh052026",
-    "gdacs": 1001353,
+    "gdacs": null,
     "code": "05S"
    }
   },
@@ -426,7 +368,7 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-12T18:00:00Z",
+   "updated": "2026-12-13T00:00:00Z",
    "track": [
     {
      "t": "2026-12-11T18:00:00Z",
@@ -460,62 +402,20 @@
      "lon": -168.9,
      "kt": 60,
      "hpa": 990
+    },
+    {
+     "t": "2026-12-13T00:00:00Z",
+     "lat": -8.3,
+     "lon": -168.2,
+     "kt": 60,
+     "hpa": 987
     }
    ],
-   "forecast": [
-    {
-     "h": 12,
-     "lat": -8.7,
-     "lon": -167.5,
-     "kt": 70
-    },
-    {
-     "h": 24,
-     "lat": -9.5,
-     "lon": -166.6,
-     "kt": 80
-    },
-    {
-     "h": 36,
-     "lat": -10.3,
-     "lon": -166.4,
-     "kt": 80
-    },
-    {
-     "h": 48,
-     "lat": -10.9,
-     "lon": -166.3,
-     "kt": 75
-    },
-    {
-     "h": 60,
-     "lat": -11.4,
-     "lon": -166.3,
-     "kt": 75
-    },
-    {
-     "h": 72,
-     "lat": -11.8,
-     "lon": -166.3,
-     "kt": 70
-    },
-    {
-     "h": 96,
-     "lat": -12.1,
-     "lon": -166.5,
-     "kt": 55
-    },
-    {
-     "h": 120,
-     "lat": -12.1,
-     "lon": -166.9,
-     "kt": 45
-    }
-   ],
-   "forecastIssued": "2026-12-12T18:00:00Z",
-   "forecastBase": "2026-12-12T18:00:00Z",
-   "source": "JTWC via GDACS + NOAA tcvitals",
-   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+   "forecast": [],
+   "forecastIssued": null,
+   "forecastBase": null,
+   "source": "NOAA tcvitals",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/00/atmos/gfs.t00z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "Fiji Meteorological Service",
@@ -529,7 +429,7 @@
    },
    "codes": {
     "atcf": "sh072026",
-    "gdacs": 1001356,
+    "gdacs": null,
     "code": "07P"
    }
   }
