@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-13T00:00:00Z",
- "fetchedAt": "2026-12-13T09:20:15Z",
+ "snapshot": "2026-12-13T06:00:00Z",
+ "fetchedAt": "2026-12-13T12:20:11Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -19,9 +19,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-13T00:00:00Z",
+   "cycle": "2026-12-13T06:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -34,7 +34,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-13T00:00:00Z",
+   "updated": "2026-12-13T06:00:00Z",
    "track": [
     {
      "t": "2026-12-02T12:00:00Z",
@@ -336,13 +336,20 @@
      "lon": 69.7,
      "kt": 120,
      "hpa": 941
+    },
+    {
+     "t": "2026-12-13T06:00:00Z",
+     "lat": -14.2,
+     "lon": 68.8,
+     "kt": 115,
+     "hpa": 948
     }
    ],
    "forecast": [],
    "forecastIssued": null,
    "forecastBase": null,
    "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/00/atmos/gfs.t00z.syndata.tcvitals.tm00",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/06/atmos/gfs.t06z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "Météo-France La Réunion",
@@ -368,7 +375,7 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-13T00:00:00Z",
+   "updated": "2026-12-13T06:00:00Z",
    "track": [
     {
      "t": "2026-12-11T18:00:00Z",
@@ -409,13 +416,20 @@
      "lon": -168.2,
      "kt": 60,
      "hpa": 987
+    },
+    {
+     "t": "2026-12-13T06:00:00Z",
+     "lat": -8.7,
+     "lon": -167.2,
+     "kt": 65,
+     "hpa": 985
     }
    ],
    "forecast": [],
    "forecastIssued": null,
    "forecastBase": null,
    "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/00/atmos/gfs.t00z.syndata.tcvitals.tm00",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/06/atmos/gfs.t06z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "Fiji Meteorological Service",
