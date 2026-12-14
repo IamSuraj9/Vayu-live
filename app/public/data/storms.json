@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-14T06:00:00Z",
- "fetchedAt": "2026-12-14T09:20:11Z",
+ "fetchedAt": "2026-12-14T12:20:12Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-14T00:00:00Z",
+   "cycle": "2026-12-14T06:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261214/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261214/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -427,7 +427,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Mon, 14 Dec 2026 07:06:46 GMT"
+    "modified": "Mon, 14 Dec 2026 09:35:16 GMT"
    },
    "codes": {
     "atcf": "sh052026",
@@ -514,7 +514,8 @@
      "t": "2026-12-14T06:00:00Z",
      "lat": -10.5,
      "lon": -165.4,
-     "kt": 85
+     "kt": 85,
+     "hpa": 970
     }
    ],
    "forecast": [
@@ -580,7 +581,7 @@
    "people": {
     "count": 371,
     "alert": "Green",
-    "modified": "Mon, 14 Dec 2026 09:06:40 GMT"
+    "modified": "Mon, 14 Dec 2026 11:20:28 GMT"
    },
    "codes": {
     "atcf": "sh072026",
