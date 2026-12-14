@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-14T06:00:00Z",
- "fetchedAt": "2026-12-14T12:20:12Z",
+ "snapshot": "2026-12-14T12:00:00Z",
+ "fetchedAt": "2026-12-14T15:20:11Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -31,7 +31,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-14T06:00:00Z",
+   "updated": "2026-12-14T12:00:00Z",
    "track": [
     {
      "t": "2026-12-02T12:00:00Z",
@@ -368,54 +368,61 @@
      "lon": 67.53,
      "kt": 105,
      "hpa": 954
+    },
+    {
+     "t": "2026-12-14T12:00:00Z",
+     "lat": -17.05,
+     "lon": 67.55,
+     "kt": 105,
+     "hpa": 954
     }
    ],
    "forecast": [
     {
      "h": 12,
-     "lat": -17.98,
-     "lon": 67.24,
-     "kt": 105
+     "lat": -19.11,
+     "lon": 67.6,
+     "kt": 95
     },
     {
      "h": 24,
-     "lat": -20.2,
-     "lon": 67.33,
-     "kt": 85
+     "lat": -20.96,
+     "lon": 68.1,
+     "kt": 70
     },
     {
      "h": 36,
-     "lat": -21.94,
-     "lon": 68.0,
+     "lat": -22.07,
+     "lon": 68.89,
      "kt": 65
     },
     {
      "h": 48,
-     "lat": -23.08,
-     "lon": 69.36,
-     "kt": 55
+     "lat": -22.72,
+     "lon": 70.14,
+     "kt": 50
     },
     {
      "h": 60,
-     "lat": -23.4,
-     "lon": 71.01,
-     "kt": 45
+     "lat": -22.93,
+     "lon": 71.58,
+     "kt": 40
     },
     {
      "h": 72,
-     "lat": -23.54,
-     "lon": 73.22,
+     "lat": -22.91,
+     "lon": 73.64,
      "kt": 40
     },
     {
      "h": 84,
-     "lat": -23.63,
-     "lon": 76.49,
+     "lat": -22.8,
+     "lon": 75.77,
      "kt": 35
     }
    ],
-   "forecastIssued": "2026-12-14T06:00:00Z",
-   "forecastBase": "2026-12-14T06:00:00Z",
+   "forecastIssued": "2026-12-14T12:00:00Z",
+   "forecastBase": "2026-12-14T12:00:00Z",
    "source": "RSMC via GDACS",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
    "authority": "RSMC",
@@ -427,7 +434,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Mon, 14 Dec 2026 09:35:16 GMT"
+    "modified": "Mon, 14 Dec 2026 13:51:08 GMT"
    },
    "codes": {
     "atcf": "sh052026",
@@ -581,7 +588,7 @@
    "people": {
     "count": 371,
     "alert": "Green",
-    "modified": "Mon, 14 Dec 2026 11:20:28 GMT"
+    "modified": "Mon, 14 Dec 2026 13:52:13 GMT"
    },
    "codes": {
     "atcf": "sh072026",
