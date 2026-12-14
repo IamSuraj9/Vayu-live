@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-13T18:00:00Z",
- "fetchedAt": "2026-12-14T00:20:10Z",
+ "snapshot": "2026-12-14T00:00:00Z",
+ "fetchedAt": "2026-12-14T03:20:09Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,13 +9,10 @@
    "errors": []
   },
   "gdacs": {
-   "ok": false,
+   "ok": true,
    "events": 2,
-   "used": 0,
-   "errors": [
-    "YANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001356&episodeid=5 (The read operation timed out)",
-    "BERTRAND-27: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001353&episodeid=46 (The read operation timed out)"
-   ]
+   "used": 2,
+   "errors": []
   },
   "tcvitals": {
    "ok": true,
@@ -34,7 +31,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-13T18:00:00Z",
+   "updated": "2026-12-14T00:00:00Z",
    "track": [
     {
      "t": "2026-12-02T12:00:00Z",
@@ -346,25 +343,81 @@
     },
     {
      "t": "2026-12-13T12:00:00Z",
-     "lat": -14.25,
-     "lon": 68.26,
+     "lat": -14.26,
+     "lon": 68.25,
      "kt": 110,
      "hpa": 954
     },
     {
      "t": "2026-12-13T18:00:00Z",
-     "lat": -14.8,
-     "lon": 68.0,
-     "kt": 105,
-     "hpa": 957
+     "lat": -14.62,
+     "lon": 67.9,
+     "kt": 110,
+     "hpa": 952
+    },
+    {
+     "t": "2026-12-14T00:00:00Z",
+     "lat": -15.27,
+     "lon": 67.67,
+     "kt": 110,
+     "hpa": 952
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/18/atmos/gfs.t18z.syndata.tcvitals.tm00",
-   "authority": "JTWC",
+   "forecast": [
+    {
+     "h": 12,
+     "lat": -17.05,
+     "lon": 67.14,
+     "kt": 110
+    },
+    {
+     "h": 24,
+     "lat": -19.12,
+     "lon": 67.0,
+     "kt": 95
+    },
+    {
+     "h": 36,
+     "lat": -21.23,
+     "lon": 67.31,
+     "kt": 70
+    },
+    {
+     "h": 48,
+     "lat": -22.71,
+     "lon": 68.41,
+     "kt": 65
+    },
+    {
+     "h": 60,
+     "lat": -23.39,
+     "lon": 70.0,
+     "kt": 50
+    },
+    {
+     "h": 72,
+     "lat": -23.61,
+     "lon": 72.23,
+     "kt": 40
+    },
+    {
+     "h": 84,
+     "lat": -23.93,
+     "lon": 75.11,
+     "kt": 40
+    },
+    {
+     "h": 96,
+     "lat": -24.32,
+     "lon": 78.51,
+     "kt": 35
+    }
+   ],
+   "forecastIssued": "2026-12-14T00:00:00Z",
+   "forecastBase": "2026-12-14T00:00:00Z",
+   "source": "RSMC via GDACS",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "authority": "RSMC",
    "official": [
     "Météo-France La Réunion",
     "https://meteofrance.re/fr/cyclone"
@@ -373,11 +426,11 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Sun, 13 Dec 2026 19:06:48 GMT"
+    "modified": "Mon, 14 Dec 2026 02:22:02 GMT"
    },
    "codes": {
     "atcf": "sh052026",
-    "gdacs": null,
+    "gdacs": 1001353,
     "code": "05S"
    }
   },
@@ -451,11 +504,60 @@
      "hpa": 979
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261213/18/atmos/gfs.t18z.syndata.tcvitals.tm00",
+   "forecast": [
+    {
+     "h": 12,
+     "lat": -10.8,
+     "lon": -165.5,
+     "kt": 80
+    },
+    {
+     "h": 24,
+     "lat": -11.4,
+     "lon": -165.4,
+     "kt": 80
+    },
+    {
+     "h": 36,
+     "lat": -12.0,
+     "lon": -165.5,
+     "kt": 80
+    },
+    {
+     "h": 48,
+     "lat": -12.5,
+     "lon": -165.5,
+     "kt": 75
+    },
+    {
+     "h": 60,
+     "lat": -12.7,
+     "lon": -165.5,
+     "kt": 70
+    },
+    {
+     "h": 72,
+     "lat": -12.8,
+     "lon": -165.6,
+     "kt": 65
+    },
+    {
+     "h": 96,
+     "lat": -12.2,
+     "lon": -166.2,
+     "kt": 45
+    },
+    {
+     "h": 120,
+     "lat": -11.7,
+     "lon": -166.7,
+     "kt": 35
+    }
+   ],
+   "forecastIssued": "2026-12-13T18:00:00Z",
+   "forecastBase": "2026-12-13T18:00:00Z",
+   "source": "JTWC via GDACS + NOAA tcvitals",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
    "authority": "JTWC",
    "official": [
     "Fiji Meteorological Service",
@@ -465,11 +567,11 @@
    "people": {
     "count": 371,
     "alert": "Green",
-    "modified": "Sun, 13 Dec 2026 20:51:06 GMT"
+    "modified": "Mon, 14 Dec 2026 02:05:25 GMT"
    },
    "codes": {
     "atcf": "sh072026",
-    "gdacs": null,
+    "gdacs": 1001356,
     "code": "07P"
    }
   }
