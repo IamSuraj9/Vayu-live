@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-15T00:00:00Z",
- "fetchedAt": "2026-12-15T06:20:09Z",
+ "fetchedAt": "2026-12-15T09:20:14Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -13,8 +13,8 @@
    "events": 2,
    "used": 0,
    "errors": [
-    "YANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001356&episodeid=7 (The read operation timed out)",
-    "BERTRAND-27: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001353&episodeid=51 (The read operation timed out)"
+    "YANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001356&episodeid=8 (The read operation timed out)",
+    "BERTRAND-27: https://www.gdacs.org/gdacsapi/api/export/gettimeline?id=830267: The read operation timed out"
    ]
   },
   "tcvitals": {
