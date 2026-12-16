@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-16T00:00:00Z",
- "fetchedAt": "2026-12-16T03:20:16Z",
+ "fetchedAt": "2026-12-16T06:20:11Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-15T18:00:00Z",
+   "cycle": "2026-12-16T00:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261215/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261216/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -31,7 +31,7 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-15T18:00:00Z",
+   "updated": "2026-12-16T00:00:00Z",
    "track": [
     {
      "t": "2026-12-11T18:00:00Z",
@@ -141,38 +141,44 @@
      "t": "2026-12-15T18:00:00Z",
      "lat": -11.8,
      "lon": -165.5,
+     "kt": 65
+    },
+    {
+     "t": "2026-12-16T00:00:00Z",
+     "lat": -11.8,
+     "lon": -165.3,
      "kt": 65,
-     "hpa": 985
+     "hpa": 984
     }
    ],
    "forecast": [
     {
-     "h": 12,
+     "h": 6,
      "lat": -11.7,
      "lon": -165.1,
      "kt": 60
     },
     {
-     "h": 24,
+     "h": 18,
      "lat": -11.3,
      "lon": -165.0,
      "kt": 50
     },
     {
-     "h": 36,
+     "h": 30,
      "lat": -10.9,
      "lon": -165.0,
      "kt": 35
     },
     {
-     "h": 48,
+     "h": 42,
      "lat": -10.6,
      "lon": -165.0,
      "kt": 25
     }
    ],
    "forecastIssued": "2026-12-15T18:00:00Z",
-   "forecastBase": "2026-12-15T18:00:00Z",
+   "forecastBase": "2026-12-16T00:00:00Z",
    "source": "JTWC via GDACS + NOAA tcvitals",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
    "authority": "JTWC",
@@ -184,7 +190,7 @@
    "people": {
     "count": 609,
     "alert": "Green",
-    "modified": "Wed, 16 Dec 2026 03:01:24 GMT"
+    "modified": "Wed, 16 Dec 2026 06:01:29 GMT"
    },
    "codes": {
     "atcf": "sh072026",
