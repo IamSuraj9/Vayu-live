@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-15T18:00:00Z",
- "fetchedAt": "2026-12-15T23:12:09Z",
+ "snapshot": "2026-12-16T00:00:00Z",
+ "fetchedAt": "2026-12-16T03:20:16Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -184,7 +184,7 @@
    "people": {
     "count": 609,
     "alert": "Green",
-    "modified": "Tue, 15 Dec 2026 20:35:31 GMT"
+    "modified": "Wed, 16 Dec 2026 03:01:24 GMT"
    },
    "codes": {
     "atcf": "sh072026",
@@ -200,7 +200,7 @@
    "basin": "South-West Indian Ocean",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-15T18:00:00Z",
+   "updated": "2026-12-16T00:00:00Z",
    "track": [
     {
      "t": "2026-12-02T12:00:00Z",
@@ -568,47 +568,54 @@
     },
     {
      "t": "2026-12-15T12:00:00Z",
-     "lat": -20.38,
-     "lon": 67.67,
+     "lat": -20.37,
+     "lon": 67.69,
      "kt": 75,
      "hpa": 983
     },
     {
      "t": "2026-12-15T18:00:00Z",
-     "lat": -20.93,
-     "lon": 67.94,
+     "lat": -21.02,
+     "lon": 67.7,
      "kt": 65,
      "hpa": 986
+    },
+    {
+     "t": "2026-12-16T00:00:00Z",
+     "lat": -21.58,
+     "lon": 67.65,
+     "kt": 50,
+     "hpa": 990
     }
    ],
    "forecast": [
     {
      "h": 12,
-     "lat": -21.63,
-     "lon": 68.24,
-     "kt": 45
-    },
-    {
-     "h": 24,
-     "lat": -21.84,
-     "lon": 69.07,
+     "lat": -21.85,
+     "lon": 68.2,
      "kt": 40
     },
     {
-     "h": 36,
-     "lat": -21.63,
-     "lon": 69.95,
+     "h": 24,
+     "lat": -21.67,
+     "lon": 68.95,
      "kt": 35
     },
     {
+     "h": 36,
+     "lat": -21.36,
+     "lon": 69.67,
+     "kt": 30
+    },
+    {
      "h": 48,
-     "lat": -21.29,
-     "lon": 70.43,
+     "lat": -20.37,
+     "lon": 70.02,
      "kt": 30
     }
    ],
-   "forecastIssued": "2026-12-15T18:00:00Z",
-   "forecastBase": "2026-12-15T18:00:00Z",
+   "forecastIssued": "2026-12-16T00:00:00Z",
+   "forecastBase": "2026-12-16T00:00:00Z",
    "source": "RSMC via GDACS",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
    "authority": "RSMC",
@@ -620,7 +627,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Tue, 15 Dec 2026 20:50:23 GMT"
+    "modified": "Wed, 16 Dec 2026 02:50:23 GMT"
    },
    "codes": {
     "atcf": "sh052026",
