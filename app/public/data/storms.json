@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-16T18:00:00Z",
- "fetchedAt": "2026-12-17T03:20:11Z",
+ "fetchedAt": "2026-12-17T06:20:10Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-16T18:00:00Z",
+   "cycle": "2026-12-17T00:00:00Z",
    "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261216/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261217/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -29,7 +29,7 @@
    "rawName": "YANI",
    "kind": "cyclone",
    "basin": "South Pacific",
-   "status": "active",
+   "status": "ended",
    "stale": false,
    "updated": "2026-12-16T18:00:00Z",
    "track": [
@@ -206,7 +206,7 @@
    "rawName": "BERTRAND",
    "kind": "cyclone",
    "basin": "South-West Indian Ocean",
-   "status": "active",
+   "status": "ended",
    "stale": false,
    "updated": "2026-12-16T18:00:00Z",
    "track": [
