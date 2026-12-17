@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-16T18:00:00Z",
- "fetchedAt": "2026-12-17T00:20:11Z",
+ "fetchedAt": "2026-12-17T03:20:11Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,12 +9,10 @@
    "errors": []
   },
   "gdacs": {
-   "ok": false,
+   "ok": true,
    "events": 2,
-   "used": 1,
-   "errors": [
-    "BERTRAND-27: https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001353&episodeid=56: The read operation timed out"
-   ]
+   "used": 2,
+   "errors": []
   },
   "tcvitals": {
    "ok": true,
@@ -619,12 +617,31 @@
      "hpa": 1003
     }
    ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261216/18/atmos/gfs.t18z.syndata.tcvitals.tm00",
-   "authority": "JTWC",
+   "forecast": [
+    {
+     "h": 12,
+     "lat": -21.28,
+     "lon": 69.04,
+     "kt": 35
+    },
+    {
+     "h": 24,
+     "lat": -20.68,
+     "lon": 69.5,
+     "kt": 30
+    },
+    {
+     "h": 36,
+     "lat": -19.79,
+     "lon": 69.67,
+     "kt": 30
+    }
+   ],
+   "forecastIssued": "2026-12-16T06:00:00Z",
+   "forecastBase": "2026-12-16T18:00:00Z",
+   "source": "RSMC via GDACS + NOAA tcvitals",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
+   "authority": "RSMC",
    "official": [
     "Météo-France La Réunion",
     "https://meteofrance.re/fr/cyclone"
@@ -637,7 +654,7 @@
    },
    "codes": {
     "atcf": "sh052026",
-    "gdacs": null,
+    "gdacs": 1001353,
     "code": "05S"
    }
   }
