@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-18T09:20:13Z",
- "fetchedAt": "2026-12-18T09:20:13Z",
+ "snapshot": "2026-12-18T12:20:32Z",
+ "fetchedAt": "2026-12-18T12:20:32Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,14 +9,12 @@
    "errors": []
   },
   "gdacs": {
-   "ok": true,
-   "events": 1,
-   "used": 1,
-   "errors": []
+   "ok": false,
+   "error": "https://www.gdacs.org/xml/rss.xml: <urlopen error timed out>"
   },
   "tcvitals": {
    "ok": false,
-   "error": "no tcvitals cycle available: HTTP 403 for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261218/06/atmos/gfs.t06z.syndata.tcvitals.tm00; https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261218/00/atmos/gfs.t00z.syndata.tcvitals.tm00: not a tcvitals file (cycle not publish"
+   "error": "no tcvitals cycle available: HTTP 403 for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261218/12/atmos/gfs.t12z.syndata.tcvitals.tm00; https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261218/06/atmos/gfs.t06z.syndata.tcvitals.tm00: not a tcvitals file (cycle not publish"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
