@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-16T18:00:00Z",
- "fetchedAt": "2026-12-17T21:20:09Z",
+ "fetchedAt": "2026-12-18T00:20:09Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,22 +9,194 @@
    "errors": []
   },
   "gdacs": {
-   "ok": false,
+   "ok": true,
    "events": 2,
-   "used": 1,
-   "errors": [
-    "YANI-26: time budget used up before https://www.gdacs.org/gdacsapi/api/events/getepisodedata?eventtype=TC&eventid=1001356&episodeid=11 (The read operation timed out)"
-   ]
+   "used": 2,
+   "errors": []
   },
   "tcvitals": {
-   "ok": true,
-   "cycle": "2026-12-17T00:00:00Z",
-   "storms": 2,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261217/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
+   "ok": false,
+   "error": "no tcvitals cycle available: HTTP 403 for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261218/00/atmos/gfs.t00z.syndata.tcvitals.tm00; https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261217/18/atmos/gfs.t18z.syndata.tcvitals.tm00: not a tcvitals file (cycle not publish"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
  "storms": [
+  {
+   "id": "sh072026",
+   "name": "Yani",
+   "rawName": "YANI",
+   "kind": "cyclone",
+   "basin": "South Pacific",
+   "status": "ended",
+   "stale": false,
+   "updated": "2026-12-16T18:00:00Z",
+   "track": [
+    {
+     "t": "2026-12-11T18:00:00Z",
+     "lat": -7.7,
+     "lon": -171.1,
+     "kt": 35
+    },
+    {
+     "t": "2026-12-12T00:00:00Z",
+     "lat": -7.6,
+     "lon": -171.1,
+     "kt": 40,
+     "hpa": 999
+    },
+    {
+     "t": "2026-12-12T06:00:00Z",
+     "lat": -7.8,
+     "lon": -170.3,
+     "kt": 45
+    },
+    {
+     "t": "2026-12-12T12:00:00Z",
+     "lat": -7.8,
+     "lon": -170.1,
+     "kt": 50,
+     "hpa": 992
+    },
+    {
+     "t": "2026-12-12T18:00:00Z",
+     "lat": -7.9,
+     "lon": -168.9,
+     "kt": 60
+    },
+    {
+     "t": "2026-12-13T00:00:00Z",
+     "lat": -8.3,
+     "lon": -168.2,
+     "kt": 60,
+     "hpa": 987
+    },
+    {
+     "t": "2026-12-13T06:00:00Z",
+     "lat": -8.7,
+     "lon": -167.2,
+     "kt": 65
+    },
+    {
+     "t": "2026-12-13T12:00:00Z",
+     "lat": -9.2,
+     "lon": -166.4,
+     "kt": 65,
+     "hpa": 985
+    },
+    {
+     "t": "2026-12-13T18:00:00Z",
+     "lat": -10.1,
+     "lon": -165.8,
+     "kt": 75
+    },
+    {
+     "t": "2026-12-14T00:00:00Z",
+     "lat": -10.4,
+     "lon": -165.7,
+     "kt": 85,
+     "hpa": 970
+    },
+    {
+     "t": "2026-12-14T06:00:00Z",
+     "lat": -10.5,
+     "lon": -165.4,
+     "kt": 85
+    },
+    {
+     "t": "2026-12-14T12:00:00Z",
+     "lat": -10.9,
+     "lon": -165.2,
+     "kt": 80,
+     "hpa": 973
+    },
+    {
+     "t": "2026-12-14T18:00:00Z",
+     "lat": -10.9,
+     "lon": -165.5,
+     "kt": 75
+    },
+    {
+     "t": "2026-12-15T00:00:00Z",
+     "lat": -11.1,
+     "lon": -165.8,
+     "kt": 75,
+     "hpa": 977
+    },
+    {
+     "t": "2026-12-15T06:00:00Z",
+     "lat": -11.3,
+     "lon": -165.8,
+     "kt": 70
+    },
+    {
+     "t": "2026-12-15T12:00:00Z",
+     "lat": -11.5,
+     "lon": -165.6,
+     "kt": 65,
+     "hpa": 983
+    },
+    {
+     "t": "2026-12-15T18:00:00Z",
+     "lat": -11.8,
+     "lon": -165.5,
+     "kt": 65
+    },
+    {
+     "t": "2026-12-16T00:00:00Z",
+     "lat": -11.8,
+     "lon": -165.3,
+     "kt": 65,
+     "hpa": 984
+    },
+    {
+     "t": "2026-12-16T06:00:00Z",
+     "lat": -11.4,
+     "lon": -165.2,
+     "kt": 55
+    },
+    {
+     "t": "2026-12-16T12:00:00Z",
+     "lat": -11.0,
+     "lon": -165.2,
+     "kt": 35,
+     "hpa": 999
+    },
+    {
+     "t": "2026-12-16T18:00:00Z",
+     "lat": -10.5,
+     "lon": -165.7,
+     "kt": 35
+    }
+   ],
+   "forecast": [
+    {
+     "h": 12,
+     "lat": -10.3,
+     "lon": -165.9,
+     "kt": 25
+    }
+   ],
+   "forecastIssued": "2026-12-16T18:00:00Z",
+   "forecastBase": "2026-12-16T18:00:00Z",
+   "source": "JTWC via GDACS",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356",
+   "authority": "JTWC",
+   "official": [
+    "Fiji Meteorological Service",
+    "https://www.met.gov.fj/"
+   ],
+   "windAvg": "1-minute",
+   "people": {
+    "count": 609,
+    "alert": "Green",
+    "modified": "Wed, 16 Dec 2026 21:01:57 GMT"
+   },
+   "codes": {
+    "atcf": "sh072026",
+    "gdacs": 1001356,
+    "code": null
+   }
+  },
   {
    "id": "sh052026",
    "name": "Bertrand",
@@ -464,7 +636,7 @@
    ],
    "forecastIssued": "2026-12-16T06:00:00Z",
    "forecastBase": "2026-12-16T18:00:00Z",
-   "source": "RSMC via GDACS + NOAA tcvitals",
+   "source": "RSMC via GDACS",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353",
    "authority": "RSMC",
    "official": [
@@ -480,177 +652,7 @@
    "codes": {
     "atcf": "sh052026",
     "gdacs": 1001353,
-    "code": "05S"
-   }
-  },
-  {
-   "id": "sh072026",
-   "name": "Yani",
-   "rawName": "YANI",
-   "kind": "cyclone",
-   "basin": "South Pacific",
-   "status": "ended",
-   "stale": false,
-   "updated": "2026-12-16T18:00:00Z",
-   "track": [
-    {
-     "t": "2026-12-11T18:00:00Z",
-     "lat": -7.7,
-     "lon": -171.1,
-     "kt": 35
-    },
-    {
-     "t": "2026-12-12T00:00:00Z",
-     "lat": -7.6,
-     "lon": -171.1,
-     "kt": 40,
-     "hpa": 999
-    },
-    {
-     "t": "2026-12-12T06:00:00Z",
-     "lat": -7.8,
-     "lon": -170.3,
-     "kt": 45
-    },
-    {
-     "t": "2026-12-12T12:00:00Z",
-     "lat": -7.8,
-     "lon": -170.1,
-     "kt": 50,
-     "hpa": 992
-    },
-    {
-     "t": "2026-12-12T18:00:00Z",
-     "lat": -7.9,
-     "lon": -168.9,
-     "kt": 60
-    },
-    {
-     "t": "2026-12-13T00:00:00Z",
-     "lat": -8.3,
-     "lon": -168.2,
-     "kt": 60,
-     "hpa": 987
-    },
-    {
-     "t": "2026-12-13T06:00:00Z",
-     "lat": -8.7,
-     "lon": -167.2,
-     "kt": 65
-    },
-    {
-     "t": "2026-12-13T12:00:00Z",
-     "lat": -9.2,
-     "lon": -166.4,
-     "kt": 65,
-     "hpa": 985
-    },
-    {
-     "t": "2026-12-13T18:00:00Z",
-     "lat": -10.1,
-     "lon": -165.8,
-     "kt": 75
-    },
-    {
-     "t": "2026-12-14T00:00:00Z",
-     "lat": -10.4,
-     "lon": -165.7,
-     "kt": 85,
-     "hpa": 970
-    },
-    {
-     "t": "2026-12-14T06:00:00Z",
-     "lat": -10.5,
-     "lon": -165.4,
-     "kt": 85
-    },
-    {
-     "t": "2026-12-14T12:00:00Z",
-     "lat": -10.9,
-     "lon": -165.2,
-     "kt": 80,
-     "hpa": 973
-    },
-    {
-     "t": "2026-12-14T18:00:00Z",
-     "lat": -10.9,
-     "lon": -165.5,
-     "kt": 75
-    },
-    {
-     "t": "2026-12-15T00:00:00Z",
-     "lat": -11.1,
-     "lon": -165.8,
-     "kt": 75,
-     "hpa": 977
-    },
-    {
-     "t": "2026-12-15T06:00:00Z",
-     "lat": -11.3,
-     "lon": -165.8,
-     "kt": 70
-    },
-    {
-     "t": "2026-12-15T12:00:00Z",
-     "lat": -11.5,
-     "lon": -165.6,
-     "kt": 65,
-     "hpa": 983
-    },
-    {
-     "t": "2026-12-15T18:00:00Z",
-     "lat": -11.8,
-     "lon": -165.5,
-     "kt": 65
-    },
-    {
-     "t": "2026-12-16T00:00:00Z",
-     "lat": -11.8,
-     "lon": -165.3,
-     "kt": 65,
-     "hpa": 984
-    },
-    {
-     "t": "2026-12-16T06:00:00Z",
-     "lat": -11.4,
-     "lon": -165.2,
-     "kt": 55
-    },
-    {
-     "t": "2026-12-16T12:00:00Z",
-     "lat": -11.0,
-     "lon": -165.2,
-     "kt": 35,
-     "hpa": 999
-    },
-    {
-     "t": "2026-12-16T18:00:00Z",
-     "lat": -10.5,
-     "lon": -165.7,
-     "kt": 35,
-     "hpa": 1000
-    }
-   ],
-   "forecast": [],
-   "forecastIssued": null,
-   "forecastBase": null,
-   "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261217/00/atmos/gfs.t00z.syndata.tcvitals.tm00",
-   "authority": "JTWC",
-   "official": [
-    "Fiji Meteorological Service",
-    "https://www.met.gov.fj/"
-   ],
-   "windAvg": "1-minute",
-   "people": {
-    "count": 609,
-    "alert": "Green",
-    "modified": "Wed, 16 Dec 2026 21:01:57 GMT"
-   },
-   "codes": {
-    "atcf": "sh072026",
-    "gdacs": null,
-    "code": "07P"
+    "code": null
    }
   }
  ]
