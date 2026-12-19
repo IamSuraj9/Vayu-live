@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-19T21:20:12Z",
- "fetchedAt": "2026-12-19T21:20:12Z",
+ "snapshot": "2026-12-19T18:00:00Z",
+ "fetchedAt": "2026-12-19T23:53:16Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -15,10 +15,49 @@
    "errors": []
   },
   "tcvitals": {
-   "ok": false,
-   "error": "no tcvitals cycle available: HTTP 403 for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261219/18/atmos/gfs.t18z.syndata.tcvitals.tm00; https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261219/12/atmos/gfs.t12z.syndata.tcvitals.tm00: not a tcvitals file (cycle not publish"
+   "ok": true,
+   "cycle": "2026-12-19T18:00:00Z",
+   "storms": 1,
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261219/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
- "storms": []
+ "storms": [
+  {
+   "id": "sh072026",
+   "name": "Yani",
+   "rawName": "YANI",
+   "kind": "cyclone",
+   "basin": "South Pacific",
+   "status": "active",
+   "stale": false,
+   "updated": "2026-12-19T18:00:00Z",
+   "track": [
+    {
+     "t": "2026-12-19T18:00:00Z",
+     "lat": -10.0,
+     "lon": -163.2,
+     "kt": 30,
+     "hpa": 1004
+    }
+   ],
+   "forecast": [],
+   "forecastIssued": null,
+   "forecastBase": null,
+   "source": "NOAA tcvitals",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261219/18/atmos/gfs.t18z.syndata.tcvitals.tm00",
+   "authority": "JTWC",
+   "official": [
+    "Fiji Meteorological Service",
+    "https://www.met.gov.fj/"
+   ],
+   "windAvg": "1-minute",
+   "people": null,
+   "codes": {
+    "atcf": "sh072026",
+    "gdacs": null,
+    "code": "07P"
+   }
+  }
+ ]
 }
