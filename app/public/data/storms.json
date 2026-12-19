@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-19T09:16:44Z",
- "fetchedAt": "2026-12-19T09:16:44Z",
+ "snapshot": "2026-12-19T12:20:13Z",
+ "fetchedAt": "2026-12-19T12:20:13Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,7 +16,7 @@
   },
   "tcvitals": {
    "ok": false,
-   "error": "no tcvitals cycle available: HTTP 403 for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261219/06/atmos/gfs.t06z.syndata.tcvitals.tm00; https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261219/00/atmos/gfs.t00z.syndata.tcvitals.tm00: not a tcvitals file (cycle not publish"
+   "error": "no tcvitals cycle available: HTTP 403 for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261219/12/atmos/gfs.t12z.syndata.tcvitals.tm00; https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261219/06/atmos/gfs.t06z.syndata.tcvitals.tm00: not a tcvitals file (cycle not publish"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
