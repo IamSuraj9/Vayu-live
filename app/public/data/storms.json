@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-20T06:00:00Z",
- "fetchedAt": "2026-12-20T15:20:14Z",
+ "snapshot": "2026-12-20T12:00:00Z",
+ "fetchedAt": "2026-12-20T18:20:12Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-20T06:00:00Z",
+   "cycle": "2026-12-20T12:00:00Z",
    "storms": 1,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261220/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261220/12/atmos/gfs.t12z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -31,7 +31,7 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-20T06:00:00Z",
+   "updated": "2026-12-20T12:00:00Z",
    "track": [
     {
      "t": "2026-12-19T18:00:00Z",
@@ -53,13 +53,20 @@
      "lon": -162.7,
      "kt": 30,
      "hpa": 1004
+    },
+    {
+     "t": "2026-12-20T12:00:00Z",
+     "lat": -10.8,
+     "lon": -162.1,
+     "kt": 25,
+     "hpa": 1004
     }
    ],
    "forecast": [],
    "forecastIssued": null,
    "forecastBase": null,
    "source": "NOAA tcvitals",
-   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261220/06/atmos/gfs.t06z.syndata.tcvitals.tm00",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261220/12/atmos/gfs.t12z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "Fiji Meteorological Service",
