@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-20T12:00:00Z",
- "fetchedAt": "2026-12-21T18:20:16Z",
+ "fetchedAt": "2026-12-21T21:05:38Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,10 +9,8 @@
    "errors": []
   },
   "gdacs": {
-   "ok": true,
-   "events": 0,
-   "used": 0,
-   "errors": []
+   "ok": false,
+   "error": "https://www.gdacs.org/xml/rss.xml: <urlopen error timed out>"
   },
   "tcvitals": {
    "ok": false,
