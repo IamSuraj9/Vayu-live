@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-20T12:00:00Z",
- "fetchedAt": "2026-12-21T15:20:16Z",
+ "fetchedAt": "2026-12-21T18:20:16Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -15,10 +15,8 @@
    "errors": []
   },
   "tcvitals": {
-   "ok": true,
-   "cycle": "2026-12-20T18:00:00Z",
-   "storms": 1,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261220/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
+   "ok": false,
+   "error": "no tcvitals cycle available: HTTP 403 for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261221/18/atmos/gfs.t18z.syndata.tcvitals.tm00; https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261221/12/atmos/gfs.t12z.syndata.tcvitals.tm00: not a tcvitals file (cycle not publish"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -30,7 +28,7 @@
    "kind": "cyclone",
    "basin": "South Pacific",
    "status": "ended",
-   "stale": false,
+   "stale": true,
    "updated": "2026-12-20T12:00:00Z",
    "track": [
     {
