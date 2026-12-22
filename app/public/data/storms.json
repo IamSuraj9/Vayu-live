@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-22T06:20:13Z",
- "fetchedAt": "2026-12-22T06:20:13Z",
+ "snapshot": "2026-12-22T06:00:00Z",
+ "fetchedAt": "2026-12-22T09:20:15Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -10,8 +10,8 @@
   },
   "gdacs": {
    "ok": true,
-   "events": 0,
-   "used": 0,
+   "events": 1,
+   "used": 1,
    "errors": []
   },
   "tcvitals": {
@@ -20,5 +20,88 @@
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
- "storms": []
+ "storms": [
+  {
+   "id": "gdacs-1001357",
+   "name": "Eight",
+   "rawName": "EIGHT",
+   "kind": "cyclone",
+   "basin": "South Pacific",
+   "status": "active",
+   "stale": false,
+   "updated": "2026-12-22T06:00:00Z",
+   "track": [
+    {
+     "t": "2026-12-22T06:00:00Z",
+     "lat": -10.3,
+     "lon": -147.0,
+     "kt": 35
+    }
+   ],
+   "forecast": [
+    {
+     "h": 12,
+     "lat": -11.4,
+     "lon": -147.6,
+     "kt": 50
+    },
+    {
+     "h": 24,
+     "lat": -12.6,
+     "lon": -148.4,
+     "kt": 60
+    },
+    {
+     "h": 36,
+     "lat": -13.7,
+     "lon": -149.0,
+     "kt": 65
+    },
+    {
+     "h": 48,
+     "lat": -14.7,
+     "lon": -149.3,
+     "kt": 60
+    },
+    {
+     "h": 60,
+     "lat": -15.6,
+     "lon": -149.7,
+     "kt": 50
+    },
+    {
+     "h": 72,
+     "lat": -16.3,
+     "lon": -150.1,
+     "kt": 40
+    },
+    {
+     "h": 96,
+     "lat": -17.0,
+     "lon": -150.5,
+     "kt": 25
+    }
+   ],
+   "forecastIssued": "2026-12-22T06:00:00Z",
+   "forecastBase": "2026-12-22T06:00:00Z",
+   "source": "JTWC via GDACS",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
+   "authority": "JTWC",
+   "official": [
+    "Fiji Meteorological Service",
+    "https://www.met.gov.fj/"
+   ],
+   "windAvg": "1-minute",
+   "people": {
+    "count": 0,
+    "alert": "Green",
+    "modified": "Tue, 22 Dec 2026 09:05:01 GMT"
+   },
+   "codes": {
+    "atcf": null,
+    "gdacs": 1001357,
+    "code": null
+   }
+  }
+ ]
 }
