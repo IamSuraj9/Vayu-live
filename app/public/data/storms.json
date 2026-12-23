@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-23T00:00:00Z",
- "fetchedAt": "2026-12-23T06:20:13Z",
+ "snapshot": "2026-12-23T06:00:00Z",
+ "fetchedAt": "2026-12-23T09:20:15Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -31,7 +31,7 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-23T00:00:00Z",
+   "updated": "2026-12-23T06:00:00Z",
    "track": [
     {
      "t": "2026-12-22T06:00:00Z",
@@ -58,54 +58,54 @@
      "lon": -148.1,
      "kt": 55,
      "hpa": 990
+    },
+    {
+     "t": "2026-12-23T06:00:00Z",
+     "lat": -12.5,
+     "lon": -148.6,
+     "kt": 65
     }
    ],
    "forecast": [
     {
-     "h": 6,
-     "lat": -12.7,
-     "lon": -148.7,
-     "kt": 65
+     "h": 12,
+     "lat": -13.6,
+     "lon": -149.2,
+     "kt": 75
     },
     {
-     "h": 18,
-     "lat": -13.8,
-     "lon": -149.3,
+     "h": 24,
+     "lat": -14.5,
+     "lon": -149.5,
      "kt": 70
     },
     {
-     "h": 30,
-     "lat": -14.8,
-     "lon": -149.7,
-     "kt": 60
-    },
-    {
-     "h": 42,
+     "h": 36,
      "lat": -15.4,
-     "lon": -149.9,
-     "kt": 50
+     "lon": -149.7,
+     "kt": 55
     },
     {
-     "h": 54,
+     "h": 48,
      "lat": -16.0,
-     "lon": -150.0,
-     "kt": 40
+     "lon": -149.8,
+     "kt": 45
     },
     {
-     "h": 66,
-     "lat": -16.7,
-     "lon": -150.2,
+     "h": 60,
+     "lat": -16.8,
+     "lon": -149.8,
      "kt": 35
     },
     {
-     "h": 90,
-     "lat": -17.7,
-     "lon": -150.1,
+     "h": 72,
+     "lat": -17.8,
+     "lon": -149.7,
      "kt": 30
     }
    ],
-   "forecastIssued": "2026-12-22T18:00:00Z",
-   "forecastBase": "2026-12-23T00:00:00Z",
+   "forecastIssued": "2026-12-23T06:00:00Z",
+   "forecastBase": "2026-12-23T06:00:00Z",
    "source": "JTWC via GDACS + NOAA tcvitals",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
    "authority": "JTWC",
@@ -117,7 +117,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Wed, 23 Dec 2026 05:05:01 GMT"
+    "modified": "Wed, 23 Dec 2026 08:50:31 GMT"
    },
    "codes": {
     "atcf": "sh082026",
