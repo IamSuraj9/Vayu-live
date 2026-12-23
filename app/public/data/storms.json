@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-23T12:00:00Z",
- "fetchedAt": "2026-12-23T18:20:14Z",
+ "snapshot": "2026-12-23T18:00:00Z",
+ "fetchedAt": "2026-12-23T21:20:17Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -31,7 +31,7 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-23T12:00:00Z",
+   "updated": "2026-12-23T18:00:00Z",
    "track": [
     {
      "t": "2026-12-22T06:00:00Z",
@@ -71,48 +71,48 @@
      "lon": -148.9,
      "kt": 70,
      "hpa": 980
+    },
+    {
+     "t": "2026-12-23T18:00:00Z",
+     "lat": -13.6,
+     "lon": -149.0,
+     "kt": 65
     }
    ],
    "forecast": [
     {
-     "h": 6,
-     "lat": -13.6,
-     "lon": -149.2,
-     "kt": 75
+     "h": 12,
+     "lat": -14.4,
+     "lon": -149.4,
+     "kt": 60
     },
     {
-     "h": 18,
-     "lat": -14.5,
+     "h": 24,
+     "lat": -15.2,
      "lon": -149.5,
-     "kt": 70
+     "kt": 50
     },
     {
-     "h": 30,
-     "lat": -15.4,
-     "lon": -149.7,
-     "kt": 55
+     "h": 36,
+     "lat": -15.9,
+     "lon": -149.5,
+     "kt": 40
     },
     {
-     "h": 42,
-     "lat": -16.0,
-     "lon": -149.8,
-     "kt": 45
-    },
-    {
-     "h": 54,
-     "lat": -16.8,
-     "lon": -149.8,
+     "h": 48,
+     "lat": -16.7,
+     "lon": -149.4,
      "kt": 35
     },
     {
-     "h": 66,
-     "lat": -17.8,
-     "lon": -149.7,
+     "h": 60,
+     "lat": -17.4,
+     "lon": -149.3,
      "kt": 30
     }
    ],
-   "forecastIssued": "2026-12-23T06:00:00Z",
-   "forecastBase": "2026-12-23T12:00:00Z",
+   "forecastIssued": "2026-12-23T18:00:00Z",
+   "forecastBase": "2026-12-23T18:00:00Z",
    "source": "JTWC via GDACS + NOAA tcvitals",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
    "authority": "JTWC",
@@ -124,7 +124,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Wed, 23 Dec 2026 17:35:00 GMT"
+    "modified": "Wed, 23 Dec 2026 20:50:01 GMT"
    },
    "codes": {
     "atcf": "sh082026",
