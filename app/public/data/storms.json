@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-23T18:00:00Z",
- "fetchedAt": "2026-12-24T03:20:16Z",
+ "snapshot": "2026-12-24T00:00:00Z",
+ "fetchedAt": "2026-12-24T06:20:13Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-23T18:00:00Z",
+   "cycle": "2026-12-24T00:00:00Z",
    "storms": 1,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261223/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261224/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -31,7 +31,7 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-23T18:00:00Z",
+   "updated": "2026-12-24T00:00:00Z",
    "track": [
     {
      "t": "2026-12-22T06:00:00Z",
@@ -76,44 +76,50 @@
      "t": "2026-12-23T18:00:00Z",
      "lat": -13.6,
      "lon": -149.0,
-     "kt": 65,
-     "hpa": 985
+     "kt": 65
+    },
+    {
+     "t": "2026-12-24T00:00:00Z",
+     "lat": -14.2,
+     "lon": -149.1,
+     "kt": 60,
+     "hpa": 987
     }
    ],
    "forecast": [
     {
-     "h": 12,
+     "h": 6,
      "lat": -14.4,
      "lon": -149.4,
      "kt": 60
     },
     {
-     "h": 24,
+     "h": 18,
      "lat": -15.2,
      "lon": -149.5,
      "kt": 50
     },
     {
-     "h": 36,
+     "h": 30,
      "lat": -15.9,
      "lon": -149.5,
      "kt": 40
     },
     {
-     "h": 48,
+     "h": 42,
      "lat": -16.7,
      "lon": -149.4,
      "kt": 35
     },
     {
-     "h": 60,
+     "h": 54,
      "lat": -17.4,
      "lon": -149.3,
      "kt": 30
     }
    ],
    "forecastIssued": "2026-12-23T18:00:00Z",
-   "forecastBase": "2026-12-23T18:00:00Z",
+   "forecastBase": "2026-12-24T00:00:00Z",
    "source": "JTWC via GDACS + NOAA tcvitals",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
    "authority": "JTWC",
@@ -125,7 +131,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Wed, 23 Dec 2026 23:35:02 GMT"
+    "modified": "Thu, 24 Dec 2026 05:35:02 GMT"
    },
    "codes": {
     "atcf": "sh082026",
