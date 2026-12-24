@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-24T06:00:00Z",
- "fetchedAt": "2026-12-24T09:20:16Z",
+ "fetchedAt": "2026-12-24T12:20:14Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -9,16 +9,14 @@
    "errors": []
   },
   "gdacs": {
-   "ok": true,
-   "events": 1,
-   "used": 1,
-   "errors": []
+   "ok": false,
+   "error": "https://www.gdacs.org/xml/rss.xml: <urlopen error timed out>"
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-24T00:00:00Z",
+   "cycle": "2026-12-24T06:00:00Z",
    "storms": 1,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261224/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261224/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -89,39 +87,15 @@
      "t": "2026-12-24T06:00:00Z",
      "lat": -14.6,
      "lon": -149.0,
-     "kt": 55
+     "kt": 55,
+     "hpa": 990
     }
    ],
-   "forecast": [
-    {
-     "h": 12,
-     "lat": -15.4,
-     "lon": -148.9,
-     "kt": 45
-    },
-    {
-     "h": 24,
-     "lat": -16.2,
-     "lon": -148.8,
-     "kt": 40
-    },
-    {
-     "h": 36,
-     "lat": -17.0,
-     "lon": -148.6,
-     "kt": 35
-    },
-    {
-     "h": 48,
-     "lat": -18.2,
-     "lon": -148.1,
-     "kt": 30
-    }
-   ],
-   "forecastIssued": "2026-12-24T06:00:00Z",
-   "forecastBase": "2026-12-24T06:00:00Z",
-   "source": "JTWC via GDACS + NOAA tcvitals",
-   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
+   "forecast": [],
+   "forecastIssued": null,
+   "forecastBase": null,
+   "source": "NOAA tcvitals",
+   "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261224/06/atmos/gfs.t06z.syndata.tcvitals.tm00",
    "authority": "JTWC",
    "official": [
     "Fiji Meteorological Service",
@@ -135,7 +109,7 @@
    },
    "codes": {
     "atcf": "sh082026",
-    "gdacs": 1001357,
+    "gdacs": null,
     "code": "08P"
    }
   }
