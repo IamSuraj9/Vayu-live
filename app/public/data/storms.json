@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-24T06:00:00Z",
- "fetchedAt": "2026-12-24T15:20:15Z",
+ "snapshot": "2026-12-24T12:00:00Z",
+ "fetchedAt": "2026-12-24T18:20:13Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-24T06:00:00Z",
+   "cycle": "2026-12-24T12:00:00Z",
    "storms": 1,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261224/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261224/12/atmos/gfs.t12z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -31,7 +31,7 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-24T06:00:00Z",
+   "updated": "2026-12-24T12:00:00Z",
    "track": [
     {
      "t": "2026-12-22T06:00:00Z",
@@ -89,38 +89,44 @@
      "t": "2026-12-24T06:00:00Z",
      "lat": -14.6,
      "lon": -149.0,
-     "kt": 55,
-     "hpa": 990
+     "kt": 55
+    },
+    {
+     "t": "2026-12-24T12:00:00Z",
+     "lat": -14.6,
+     "lon": -149.1,
+     "kt": 45,
+     "hpa": 995
     }
    ],
    "forecast": [
     {
-     "h": 12,
+     "h": 6,
      "lat": -15.4,
      "lon": -148.9,
      "kt": 45
     },
     {
-     "h": 24,
+     "h": 18,
      "lat": -16.2,
      "lon": -148.8,
      "kt": 40
     },
     {
-     "h": 36,
+     "h": 30,
      "lat": -17.0,
      "lon": -148.6,
      "kt": 35
     },
     {
-     "h": 48,
+     "h": 42,
      "lat": -18.2,
      "lon": -148.1,
      "kt": 30
     }
    ],
    "forecastIssued": "2026-12-24T06:00:00Z",
-   "forecastBase": "2026-12-24T06:00:00Z",
+   "forecastBase": "2026-12-24T12:00:00Z",
    "source": "JTWC via GDACS + NOAA tcvitals",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
    "authority": "JTWC",
@@ -132,7 +138,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Thu, 24 Dec 2026 11:05:01 GMT"
+    "modified": "Thu, 24 Dec 2026 17:35:01 GMT"
    },
    "codes": {
     "atcf": "sh082026",
