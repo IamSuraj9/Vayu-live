@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-25T00:00:00Z",
- "fetchedAt": "2026-12-25T06:20:12Z",
+ "snapshot": "2026-12-25T06:00:00Z",
+ "fetchedAt": "2026-12-25T09:20:31Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -31,7 +31,7 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-25T00:00:00Z",
+   "updated": "2026-12-25T06:00:00Z",
    "track": [
     {
      "t": "2026-12-22T06:00:00Z",
@@ -110,30 +110,24 @@
      "lon": -148.5,
      "kt": 40,
      "hpa": 998
+    },
+    {
+     "t": "2026-12-25T06:00:00Z",
+     "lat": -15.3,
+     "lon": -148.9,
+     "kt": 35
     }
    ],
    "forecast": [
     {
-     "h": 6,
-     "lat": -15.6,
-     "lon": -148.7,
-     "kt": 35
-    },
-    {
-     "h": 18,
-     "lat": -16.3,
-     "lon": -148.6,
-     "kt": 35
-    },
-    {
-     "h": 30,
-     "lat": -17.2,
-     "lon": -148.4,
+     "h": 12,
+     "lat": -16.1,
+     "lon": -149.0,
      "kt": 30
     }
    ],
-   "forecastIssued": "2026-12-24T18:00:00Z",
-   "forecastBase": "2026-12-25T00:00:00Z",
+   "forecastIssued": "2026-12-25T06:00:00Z",
+   "forecastBase": "2026-12-25T06:00:00Z",
    "source": "JTWC via GDACS + NOAA tcvitals",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
    "authority": "JTWC",
@@ -145,7 +139,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Fri, 25 Dec 2026 05:05:01 GMT"
+    "modified": "Fri, 25 Dec 2026 08:20:01 GMT"
    },
    "codes": {
     "atcf": "sh082026",
