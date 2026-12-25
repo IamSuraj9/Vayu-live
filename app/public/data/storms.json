@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-25T06:00:00Z",
- "fetchedAt": "2026-12-25T09:20:31Z",
+ "fetchedAt": "2026-12-25T12:20:14Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-25T00:00:00Z",
+   "cycle": "2026-12-25T06:00:00Z",
    "storms": 1,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261225/00/atmos/gfs.t00z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261225/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -115,7 +115,8 @@
      "t": "2026-12-25T06:00:00Z",
      "lat": -15.3,
      "lon": -148.9,
-     "kt": 35
+     "kt": 35,
+     "hpa": 1001
     }
    ],
    "forecast": [
@@ -139,7 +140,7 @@
    "people": {
     "count": 0,
     "alert": "Green",
-    "modified": "Fri, 25 Dec 2026 08:20:01 GMT"
+    "modified": "Fri, 25 Dec 2026 11:05:02 GMT"
    },
    "codes": {
     "atcf": "sh082026",
