@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2026-12-25T06:00:00Z",
- "fetchedAt": "2026-12-25T15:20:15Z",
+ "snapshot": "2026-12-25T12:00:00Z",
+ "fetchedAt": "2026-12-25T18:20:14Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -16,9 +16,9 @@
   },
   "tcvitals": {
    "ok": true,
-   "cycle": "2026-12-25T06:00:00Z",
+   "cycle": "2026-12-25T12:00:00Z",
    "storms": 1,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261225/06/atmos/gfs.t06z.syndata.tcvitals.tm00"
+   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261225/12/atmos/gfs.t12z.syndata.tcvitals.tm00"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -31,7 +31,7 @@
    "basin": "South Pacific",
    "status": "active",
    "stale": false,
-   "updated": "2026-12-25T06:00:00Z",
+   "updated": "2026-12-25T12:00:00Z",
    "track": [
     {
      "t": "2026-12-22T06:00:00Z",
@@ -115,20 +115,26 @@
      "t": "2026-12-25T06:00:00Z",
      "lat": -15.3,
      "lon": -148.9,
-     "kt": 35,
-     "hpa": 1001
+     "kt": 35
+    },
+    {
+     "t": "2026-12-25T12:00:00Z",
+     "lat": -15.4,
+     "lon": -149.2,
+     "kt": 30,
+     "hpa": 1002
     }
    ],
    "forecast": [
     {
-     "h": 12,
+     "h": 6,
      "lat": -16.1,
      "lon": -149.0,
      "kt": 30
     }
    ],
    "forecastIssued": "2026-12-25T06:00:00Z",
-   "forecastBase": "2026-12-25T06:00:00Z",
+   "forecastBase": "2026-12-25T12:00:00Z",
    "source": "JTWC via GDACS + NOAA tcvitals",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
    "authority": "JTWC",
