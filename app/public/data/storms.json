@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2026-12-25T12:00:00Z",
- "fetchedAt": "2026-12-26T17:41:12Z",
+ "fetchedAt": "2026-12-26T21:20:14Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -15,10 +15,8 @@
    "errors": []
   },
   "tcvitals": {
-   "ok": true,
-   "cycle": "2026-12-25T18:00:00Z",
-   "storms": 1,
-   "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261225/18/atmos/gfs.t18z.syndata.tcvitals.tm00"
+   "ok": false,
+   "error": "no tcvitals cycle available: HTTP 403 for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261226/18/atmos/gfs.t18z.syndata.tcvitals.tm00; https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/gfs.20261226/12/atmos/gfs.t12z.syndata.tcvitals.tm00: not a tcvitals file (cycle not publish"
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
@@ -135,7 +133,7 @@
    ],
    "forecastIssued": "2026-12-25T06:00:00Z",
    "forecastBase": "2026-12-25T12:00:00Z",
-   "source": "JTWC via GDACS + NOAA tcvitals",
+   "source": "JTWC via GDACS",
    "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
    "authority": "JTWC",
    "official": [
@@ -151,7 +149,7 @@
    "codes": {
     "atcf": "sh082026",
     "gdacs": 1001357,
-    "code": "08P"
+    "code": null
    }
   }
  ]
