@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2027-01-02T12:20:09Z",
- "fetchedAt": "2027-01-02T12:20:09Z",
+ "snapshot": "2027-01-02T12:00:00Z",
+ "fetchedAt": "2027-01-02T15:20:11Z",
  "sources": {
   "nhc": {
    "ok": true,
@@ -10,8 +10,8 @@
   },
   "gdacs": {
    "ok": true,
-   "events": 0,
-   "used": 0,
+   "events": 1,
+   "used": 1,
    "errors": []
   },
   "tcvitals": {
@@ -20,5 +20,94 @@
   }
  },
  "credits": "Storm data: NOAA/NCEP tcvitals, US National Hurricane Center, GDACS (European Commission JRC, UN OCHA).",
- "storms": []
+ "storms": [
+  {
+   "id": "gdacs-1001358",
+   "name": "Nine",
+   "rawName": "NINE",
+   "kind": "cyclone",
+   "basin": "Australian region",
+   "status": "active",
+   "stale": false,
+   "updated": "2027-01-02T12:00:00Z",
+   "track": [
+    {
+     "t": "2027-01-02T12:00:00Z",
+     "lat": -12.0,
+     "lon": 152.3,
+     "kt": 35
+    }
+   ],
+   "forecast": [
+    {
+     "h": 12,
+     "lat": -13.3,
+     "lon": 151.5,
+     "kt": 40
+    },
+    {
+     "h": 24,
+     "lat": -14.8,
+     "lon": 151.1,
+     "kt": 50
+    },
+    {
+     "h": 36,
+     "lat": -16.1,
+     "lon": 151.3,
+     "kt": 60
+    },
+    {
+     "h": 48,
+     "lat": -17.2,
+     "lon": 152.0,
+     "kt": 75
+    },
+    {
+     "h": 60,
+     "lat": -18.0,
+     "lon": 153.4,
+     "kt": 90
+    },
+    {
+     "h": 72,
+     "lat": -18.3,
+     "lon": 155.1,
+     "kt": 80
+    },
+    {
+     "h": 96,
+     "lat": -18.5,
+     "lon": 158.9,
+     "kt": 55
+    },
+    {
+     "h": 120,
+     "lat": -19.9,
+     "lon": 164.4,
+     "kt": 45
+    }
+   ],
+   "forecastIssued": "2027-01-02T12:00:00Z",
+   "forecastBase": "2027-01-02T12:00:00Z",
+   "source": "JTWC via GDACS",
+   "sourceUrl": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001358",
+   "authority": "JTWC",
+   "official": [
+    "Bureau of Meteorology (Australia)",
+    "https://www.bom.gov.au/cyclone/"
+   ],
+   "windAvg": "1-minute",
+   "people": {
+    "count": 0,
+    "alert": "Green",
+    "modified": "Sat, 02 Jan 2027 14:05:14 GMT"
+   },
+   "codes": {
+    "atcf": null,
+    "gdacs": 1001358,
+    "code": null
+   }
+  }
+ ]
 }
